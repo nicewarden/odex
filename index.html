@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ODEX: free OSHA rules, answers and safety forms</title>
+<meta name="description" content="Free offline-style OSHA guide: 29 CFR, verified answers, safety forms, SDS, pictograms and field charts. No sign-in needed.">
+<meta name="theme-color" content="#0e1013">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+</head>
+<body>
+<div id="boot"><div class="boot-card"><img src="logo.png" alt=""><h2>ODEX</h2><div class="spin"></div><p>Loading the library (first visit only takes a moment)…</p></div></div>
+<div class="phone-head"><img src="logo.png" alt=""><b>ODEX</b><span class="sp"></span><a href="#downloads">Get the app</a></div>
+<div id="login" class="login hidden">
+  <div class="login-card">
+    <img src="logo.png" alt="" class="login-logo">
+    <h1>O-DEX</h1>
+    <p>Enter the PIN shown on the phone (More → Settings → O-DEX on the Web).</p>
+    <form id="login-form"><input id="pin" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="6-digit PIN" autofocus>
+      <button type="submit">Sign in</button></form>
+    <div id="login-msg" class="msg"></div>
+  </div>
+</div>
+<div id="app" class="shell hidden">
+  <aside class="side">
+    <div class="brand"><img src="logo.png" alt=""><div><b>O-DEX</b><span id="ver"></span></div></div>
+    <nav id="nav">
+      <a data-v="ask" class="on">Search &amp; Ask</a>
+      <a data-v="forms">Forms</a>
+      <a data-v="browse">Browse 29 CFR</a>
+      <a data-v="certs">Certifications</a>
+      <a data-v="standards">Standards: IEEE · NERC</a>
+      <a data-v="sds">SDS</a>
+      <a data-v="map">Map</a>
+      <a data-v="charts">Field charts</a>
+      <a data-v="exposure">Exposure charts</a>
+      <a data-v="limits">Exposure limits</a>
+      <a data-v="guides">Guides</a>
+      <a data-v="act">OSH Act</a>
+      <a data-v="fr">Federal Register</a>
+      <a data-v="export">Export</a>
+      <a data-v="downloads">Get the apps</a>
+      <a data-v="profile">My profile</a>
+    </nav>
+    <div class="side-foot" id="side-foot"></div>
+  </aside>
+  <main id="main"></main>
+</div>
+<script src="leaflet/leaflet.js"></script>
+<script src="odex-core.js"></script>
+<script src="odex-site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

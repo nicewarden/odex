@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Map</title>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<style>
+  html, body, #map { margin: 0; height: 100%; background: #0e1013; }
+  #bar { position: absolute; z-index: 1000; left: 8px; right: 8px; bottom: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+  #bar button { border: 0; border-radius: 22px; padding: 12px 16px; font: 600 15px system-ui, sans-serif; background: #FFD60A; color: #000; box-shadow: 0 2px 6px #0008; }
+  #bar button.ghost { background: #232830; color: #e9edf2; }
+  #info { position: absolute; z-index: 1000; left: 8px; right: 8px; top: 8px; background: #171a1fe6; color: #e9edf2; border-radius: 12px; padding: 8px 12px;
+          font: 13px system-ui, sans-serif; }
+  #info a { color: #FFD60A; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<div id="info">Tap the map to drop a pin, or Find me. Drag the pin to adjust.</div>
+<div id="bar"><button id="findme">Find me</button><button id="form" class="ghost">Start a form here</button><button id="copy" class="ghost">Copy</button></div>
+<script src="leaflet/leaflet.js"></script>
+<script>
+// O-DEX map on the phone (owner, 11/26): real map, zoom, drop / drag a pin; GPS via the app (OdexNative bridge).
+// Map data © OpenStreetMap contributors. The pin is kept on this phone only.
+"use strict";
+const N = window.OdexNative;
+if (N && N.accent) document.querySelectorAll("#bar button:not(.ghost)").forEach(b => b.style.background = N.accent());
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+function saved() { try { return JSON.parse(localStorage.getItem("odexPin") || "null"); } catch (e) { return null; } }
+const p0 = saved();
+const map = L.map("map", { zoomControl: true }).setView(p0 ? [p0.lat, p0.lon] : [39.5, -98.35], p0 ? 15 : 4);
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap contributors" }).addTo(map);
+L.Icon.Default.imagePath = "leaflet/images/";
+let pin = null;
+function setPin(lat, lon, how) {
+  lat = +(+lat).toFixed(6); lon = +(+lon).toFixed(6);
+  if (!pin) { pin = L.marker([lat, lon], { draggable: true }).addTo(map); pin.on("dragend", e => { const ll = e.target.getLatLng(); setPin(ll.lat, ll.lng, "pin moved"); }); }
+  else pin.setLatLng([lat, lon]);
+  localStorage.setItem("odexPin", JSON.stringify({ lat, lon, how }));
+  document.getElementById("info").innerHTML = `📍 ${lat}, ${lon} <span style="opacity:.7">(${esc(how)})</span>`;
+}
+if (p0) setPin(p0.lat, p0.lon, p0.how || "saved pin");
+map.on("click", e => setPin(e.latlng.lat, e.latlng.lng, "dropped by hand"));
+// the app calls this with the GPS fix (or an error)
+window.odexLocated = (lat, lon, acc, err) => {
+  if (err) { document.getElementById("info").textContent = err; return; }
+  setPin(lat, lon, `phone GPS, ±${Math.round(acc)} m`); map.setView([lat, lon], 17);
+};
+document.getElementById("findme").onclick = () => {
+  document.getElementById("info").textContent = "Getting your location…";
+  if (N) N.locate(); else document.getElementById("info").textContent = "Location isn't available here; drop the pin by hand.";
+};
+document.getElementById("form").onclick = () => { const p = saved(); if (!p) { document.getElementById("info").textContent = "Drop a pin first."; return; } if (N) N.newForm(p.lat, p.lon, p.how || ""); };
+document.getElementById("copy").onclick = () => { const p = saved(); if (p && N) N.copy(`${p.lat}, ${p.lon}`); };
+</script>
+</body>
+</html>
