@@ -1,0 +1,8568 @@
+{
+"industries": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"trades": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"positions": [
+"Worker / apprentice",
+"Equipment operator",
+"Journeyman / technician",
+"Foreman / supervisor",
+"Superintendent / site manager",
+"Safety professional",
+"Inspector / QA",
+"Trainer",
+"Engineer",
+"Project manager / owner's rep",
+"Emergency responder"
+],
+"checked": "2026-11-27",
+"certs": {
+"out-c10": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Equipment operator",
+"Journeyman / technician"
+],
+"courses": [
+{
+"p": "360training",
+"t": "OSHA 10-Hour Construction (online, DOL card)",
+"u": "https://www.360training.com/course/osha-10-hour-construction-training",
+"price": 57.19,
+"was": 89.0,
+"auto": true
+},
+{
+"p": "360training",
+"t": "NFPA 70E 2027 + OSHA 10-Hour Construction package",
+"u": "https://www.360training.com/course/nfpa-70e-and-osha-10-construction-package",
+"price": 112.19,
+"was": 114.99,
+"auto": true,
+"combo": true,
+"note": "",
+"covers": [
+"el-70e",
+"out-c10"
+]
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"out-c30": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Journeyman / technician",
+"Foreman / supervisor",
+"Superintendent / site manager",
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "360training",
+"t": "OSHA 30-Hour Construction (online, DOL card)",
+"u": "https://www.360training.com/course/osha-30-hour-construction-training",
+"price": 137.19,
+"was": 189.0,
+"auto": true
+},
+{
+"p": "360training",
+"t": "NFPA 70E 2027 + OSHA 30-Hour Construction package",
+"u": "https://www.360training.com/course/nfpa-70e-and-osha-30-construction-package",
+"price": 192.19,
+"was": 214.99,
+"auto": true,
+"combo": true,
+"note": "",
+"covers": [
+"el-70e",
+"out-c30"
+]
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"out-g10": {
+"i": [
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Equipment operator",
+"Journeyman / technician"
+],
+"courses": [
+{
+"p": "360training",
+"t": "OSHA 10-Hour General Industry (online, DOL card)",
+"u": "https://www.360training.com/course/osha-10-hour-general-industry",
+"price": 57.19,
+"was": 89.0,
+"auto": true
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"out-g30": {
+"i": [
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Foreman / supervisor",
+"Superintendent / site manager",
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "360training",
+"t": "OSHA 30-Hour General Industry (online, DOL card)",
+"u": "https://www.360training.com/course/osha-30-hour-general-industry",
+"price": 137.19,
+"was": 189.0,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"out-m10": {
+"i": [
+"Maritime"
+],
+"t": [
+"Marine & diving",
+"Welding & hot work",
+"Confined space & industrial"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor",
+"Safety professional"
+],
+"courses": [
+{
+"p": "ClickSafety (OSHA-authorized online provider, via UC San Diego)",
+"t": "OSHA 10/30-Hour online Outreach courses",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/online-osha-10-30-hour-courses",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "OSHA",
+"t": "Maritime Outreach Training Program",
+"u": "https://www.osha.gov/training/outreach/maritime",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "NCB / SEAMIST",
+"t": "OSHA 10-Hour Shipyard (instructor-led online)",
+"u": "https://natcargo.org/train/osha-10-hour-outreach-training-shipyard-course/",
+"price": 0,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"out-dsw": {
+"i": [
+"Construction",
+"Government",
+"Environmental & remediation"
+],
+"t": [
+"Demolition & abatement",
+"Excavation, trenching & civil",
+"Confined space & industrial"
+],
+"p": [
+"Worker / apprentice",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "OSHA",
+"t": "OTI Education Center course descriptions (#7600)",
+"u": "https://www.osha.gov/sites/default/files/OTI_Education_Center_Course_Descriptions.pdf",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "UT Arlington OTI Education Center",
+"t": "OSHA #7600 Disaster Site Worker (15 h)",
+"u": "https://web-ded.uta.edu/ShowSchedule.awp?Group=OSH760&Mode=GROUP&Title=OSHA+",
+"price": 395,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "RIT OTI Education Center",
+"t": "OSHA #7600 Disaster Site Worker (16 h)",
+"u": "https://www.rit.edu/academicaffairs/outreach/OSHA/courseDetails.php?course_id=256",
+"price": 425,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"GC",
+"Subcontractor"
+]
+},
+"hazwoper-40": {
+"i": [
+"Environmental & remediation",
+"Oil & gas",
+"Transportation & hazmat",
+"General industry"
+],
+"t": [
+"Demolition & abatement",
+"Confined space & industrial",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Superintendent / site manager",
+"Safety professional",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "360training",
+"t": "HAZWOPER 40-Hour",
+"u": "https://www.360training.com/course/hazwoper-40-hour-training",
+"price": 234.99,
+"was": 295.0,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"hazwoper-24": {
+"i": [
+"Environmental & remediation",
+"Oil & gas",
+"Transportation & hazmat",
+"General industry"
+],
+"t": [
+"Demolition & abatement",
+"Confined space & industrial",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Inspector / QA",
+"Safety professional"
+],
+"courses": [
+{
+"p": "360training",
+"t": "HAZWOPER 24-Hour",
+"u": "https://www.360training.com/course/hazwoper-24-hour-training",
+"price": 179.99,
+"was": 199.0,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"hazwoper-er": {
+"i": [
+"General industry",
+"Fire & life safety",
+"Transportation & hazmat",
+"Oil & gas",
+"Government"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Emergency responder",
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "HAZWOPER 8-Hour Annual Refresher",
+"u": "https://www.360training.com/course/hazwoper-8-hour-annual-refresher-training",
+"price": 49.0,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"bcsp-csp": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "BCSP (fee)",
+"t": "CSP application + exam",
+"u": "https://www.bcsp.org/credentials-at-a-glance",
+"price": 494,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"bcsp-asp": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "BCSP (fee)",
+"t": "ASP application + exam",
+"u": "https://www.bcsp.org/credentials-at-a-glance",
+"price": 494,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"bcsp-chst": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "BCSP (fee)",
+"t": "CHST application + exam",
+"u": "https://www.bcsp.org/credentials-at-a-glance",
+"price": 426,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"bcsp-ohst": {
+"i": [
+"General industry",
+"Healthcare",
+"Environmental & remediation",
+"Oil & gas"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "BCSP (fee)",
+"t": "OHST application + exam",
+"u": "https://www.bcsp.org/credentials-at-a-glance",
+"price": 426,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"bcsp-sms": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Foreman / supervisor",
+"Superintendent / site manager",
+"Trainer"
+],
+"courses": [
+{
+"p": "BCSP (fee)",
+"t": "STS application + exam",
+"u": "https://www.bcsp.org/credentials-at-a-glance",
+"price": 293,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"abih-cih": {
+"i": [
+"General industry",
+"Healthcare",
+"Environmental & remediation",
+"Oil & gas",
+"Construction"
+],
+"t": [
+"Confined space & industrial",
+"Demolition & abatement"
+],
+"p": [
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "BGC (fees)",
+"t": "CIH application",
+"u": "https://gobgc.org/bgc-annual-renewal-application-and-examination-fees/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "BGC",
+"t": "CIH applicant handbook (exam content outline)",
+"u": "https://gobgc.org/updated-applicant-cih-handbook/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"el-qualified": {
+"i": [
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS"
+],
+"p": [
+"Journeyman / technician",
+"Equipment operator",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Overhead Electric Utilities (covers 29 CFR 1910.269)",
+"u": "https://www.360training.com/course/overhead-electric-utilities-online-training",
+"price": 79.99,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "Electric Utilities & Telecommunication (covers 1910.269)",
+"u": "https://www.360training.com/course/electric-utilities-and-telecommunication-online-training",
+"price": 158.99,
+"was": null,
+"auto": true
+},
+{
+"p": "The Training Institute",
+"t": "NFPA 70E, OSHA 1910.269 & Subpart S Safety Training (self-paced online, 8 h, certificate)",
+"u": "https://51-tti.com/courses/nfpa-70e-osha-1910269-subpart-s-safety-training/",
+"price": 100.0,
+"was": null,
+"auto": false,
+"combo": true,
+"note": "No accreditation (e.g. IACET) stated on the page. NFPA 70E has no official certification: your employer decides who is qualified (1910.269 / 1910.332).",
+"covers": [
+"el-70e",
+"el-qualified",
+"el-lineman"
+]
+}
+],
+"r": [
+"Owner",
+"GC",
+"Subcontractor"
+]
+},
+"el-70e": {
+"i": [
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing"
+],
+"p": [
+"Journeyman / technician",
+"Foreman / supervisor",
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "360training",
+"t": "NFPA 70E (2024) Electrical Safety in the Workplace",
+"u": "https://www.360training.com/course/nfpa-70e-2024-standard-electrical-safety-workplace-nec",
+"price": 54.99,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "NFPA 70E Arc Flash (online)",
+"u": "https://www.360training.com/course/nfpa-70e-arc-flash-online-training",
+"price": 39.99,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "NFPA 70E 2027",
+"u": "https://www.360training.com/course/nfpa-70e-2027-standard-electrical-safety-workplace",
+"price": 59.99,
+"was": null,
+"auto": true
+},
+{
+"p": "The Training Institute",
+"t": "NFPA 70E, OSHA 1910.269 & Subpart S Safety Training (self-paced online, 8 h, certificate)",
+"u": "https://51-tti.com/courses/nfpa-70e-osha-1910269-subpart-s-safety-training/",
+"price": 100.0,
+"was": null,
+"auto": false,
+"combo": true,
+"note": "No accreditation (e.g. IACET) stated on the page. NFPA 70E has no official certification: your employer decides who is qualified (1910.269 / 1910.332).",
+"covers": [
+"el-70e",
+"el-qualified",
+"el-lineman"
+]
+},
+{
+"p": "360training",
+"t": "NFPA 70E 2027 + OSHA 10-Hour Construction package",
+"u": "https://www.360training.com/course/nfpa-70e-and-osha-10-construction-package",
+"price": 112.19,
+"was": 114.99,
+"auto": true,
+"combo": true,
+"note": "",
+"covers": [
+"el-70e",
+"out-c10"
+]
+},
+{
+"p": "360training",
+"t": "NFPA 70E 2027 + OSHA 30-Hour Construction package",
+"u": "https://www.360training.com/course/nfpa-70e-and-osha-30-construction-package",
+"price": 192.19,
+"was": 214.99,
+"auto": true,
+"combo": true,
+"note": "",
+"covers": [
+"el-70e",
+"out-c30"
+]
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"el-cescp": {
+"i": [
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS"
+],
+"p": [
+"Safety professional",
+"Engineer",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "NFPA (fee)",
+"t": "CESCP application / exam (open book, 86 questions, Prometric)",
+"u": "https://www.nfpa.org/for-professionals/certification/cescp",
+"price": 499,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"el-neta": {
+"i": [
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS"
+],
+"p": [
+"Journeyman / technician",
+"Inspector / QA",
+"Engineer"
+],
+"courses": [
+{
+"p": "NETA",
+"t": "Technician certification (through a NETA Accredited Company)",
+"u": "https://www.netaworld.org/accreditation/technician-certification",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "NETA",
+"t": "NETA practice exam",
+"u": "https://www.netaworld.org/certification-exam/neta-practice-exam",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"el-journeyman": {
+"i": [
+"Construction",
+"General industry",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS"
+],
+"p": [
+"Journeyman / technician",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "Missouri Office of Statewide Electrical Contractors",
+"t": "Statewide electrical contractor license (business)",
+"u": "https://pr.mo.gov/electricalcontractors.asp",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Prov (exam vendor)",
+"t": "Missouri journeyman exam candidate bulletin (60 questions, open book)",
+"u": "https://provexam.com/test-information/missouri-electrical-contractor-licensing/bulletin.pdf",
+"price": 80,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "Mike Holt Enterprises",
+"t": "2026 Journeyman Basic Video Program",
+"u": "https://www.mikeholt.com/productitem.php?id=7479",
+"price": 400,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "Mike Holt Enterprises",
+"t": "Comprehensive exam prep video library",
+"u": "https://www.mikeholt.com/productitem.php?id=7482",
+"price": 999,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"el-lineman": {
+"i": [
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF"
+],
+"p": [
+"Journeyman / technician",
+"Worker / apprentice",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Overhead Electric Utilities (covers 29 CFR 1910.269)",
+"u": "https://www.360training.com/course/overhead-electric-utilities-online-training",
+"price": 79.99,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "Electric Utilities & Telecommunication (covers 1910.269)",
+"u": "https://www.360training.com/course/electric-utilities-and-telecommunication-online-training",
+"price": 158.99,
+"was": null,
+"auto": true
+},
+{
+"p": "The Training Institute",
+"t": "NFPA 70E, OSHA 1910.269 & Subpart S Safety Training (self-paced online, 8 h, certificate)",
+"u": "https://51-tti.com/courses/nfpa-70e-osha-1910269-subpart-s-safety-training/",
+"price": 100.0,
+"was": null,
+"auto": false,
+"combo": true,
+"note": "No accreditation (e.g. IACET) stated on the page. NFPA 70E has no official certification: your employer decides who is qualified (1910.269 / 1910.332).",
+"covers": [
+"el-70e",
+"el-qualified",
+"el-lineman"
+]
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"el-firstaid": {
+"i": [
+"Utilities & power",
+"Solar, wind & BESS",
+"Construction",
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS",
+"Telecom, tower & RF"
+],
+"p": [
+"Worker / apprentice",
+"Journeyman / technician",
+"Foreman / supervisor",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "American Red Cross",
+"t": "Find a First Aid / CPR / AED class",
+"u": "https://www.redcross.org/take-a-class",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "American Red Cross",
+"t": "Adult & Pediatric First Aid/CPR/AED (blended)",
+"u": "https://www.redcross.org/take-a-class/classes/adult-and-pediatric-first-aid%2Fcpr%2Faed-bl/LP-00006900.html",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "American Heart Association",
+"t": "AHA course finder",
+"u": "https://cpr.heart.org/en/course-catalog-search",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"Owner",
+"GC",
+"Subcontractor"
+]
+},
+"con-crane": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom",
+"Maritime"
+],
+"t": [
+"Cranes & rigging",
+"Steel, concrete & structural",
+"Wind, solar & BESS"
+],
+"p": [
+"Equipment operator"
+],
+"courses": [
+{
+"p": "CCO (formerly NCCCO)",
+"t": "Mobile Crane Operator certification",
+"u": "https://ccocert.org/en/certifications/mobile-crane-operator/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "OECP (fees)",
+"t": "OECP written exam $210 (+ $60 per practical)",
+"u": "https://oecp.org/wp-content/uploads/2026/02/OECP-FEE-SCHEDULE-2025_compressed.pdf",
+"price": 210,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "CIC (fees)",
+"t": "CIC General Knowledge + 1 supplemental online exam (+ $90 practical scoring)",
+"u": "https://www.cicert.com/crane-certification/",
+"price": 255,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "NCCER",
+"t": "NCCER crane operator certification",
+"u": "https://www.nccer.org/crane-operator-certifications/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "NCCER",
+"t": "Accredited crane assessment providers",
+"u": "https://www.nccer.org/crane-operator-certification-providers/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-rigger": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom",
+"Maritime"
+],
+"t": [
+"Cranes & rigging",
+"Steel, concrete & structural",
+"Telecom, tower & RF",
+"Wind, solar & BESS"
+],
+"p": [
+"Journeyman / technician",
+"Worker / apprentice",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Rigger Safety Training Course (online)",
+"u": "https://www.360training.com/course/rigger-signalman-operator-safety-course-online",
+"price": 79.0,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"con-signal": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Maritime"
+],
+"t": [
+"Cranes & rigging",
+"Steel, concrete & structural",
+"Wind, solar & BESS"
+],
+"p": [
+"Worker / apprentice",
+"Journeyman / technician"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Rigger Safety Training Course (online)",
+"u": "https://www.360training.com/course/rigger-signalman-operator-safety-course-online",
+"price": 79.0,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-cp": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Foreman / supervisor",
+"Superintendent / site manager",
+"Safety professional"
+],
+"courses": [
+{
+"p": "OSHA",
+"t": "Excavation competent person: 29 CFR 1926 Subpart P",
+"u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926SubpartP",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "eTrain Today",
+"t": "Competent Person series (scaffold, fall protection, excavation)",
+"u": "https://etraintoday.com/product-category/competent-person-series/",
+"price": 49,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "Safety Video",
+"t": "Fall Protection competent person (4 h)",
+"u": "https://safety-video.com/competent-person-training/",
+"price": 100,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "360training",
+"t": "Competent Person training",
+"u": "https://www.360training.com/osha-campus/competent-person-training",
+"price": 39.99,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"con-qualified": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Engineer",
+"Superintendent / site manager",
+"Safety professional"
+],
+"courses": [
+{
+"p": "OSHA",
+"t": "29 CFR 1910.399 definition of qualified person",
+"u": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.399",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "ClickSafety",
+"t": "NFPA 70E for Qualified Persons",
+"u": "https://www.clicksafety.com/nfpa-70e-for-qualified-persons",
+"price": 140,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"con-mewp": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Roofing & work at height",
+"Steel, concrete & structural",
+"Wind, solar & BESS",
+"Telecom, tower & RF"
+],
+"p": [
+"Equipment operator",
+"Worker / apprentice"
+],
+"courses": [
+{
+"p": "SAIA",
+"t": "MEWP operator training (PAL card) class descriptions",
+"u": "https://saia.org/training-education/classdescriptions/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "OSHA Operator",
+"t": "Aerial lift certification (online theory; employer does the hands-on evaluation)",
+"u": "https://oshaoperator.com/aerial-lift-certification",
+"price": 39,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-forklift": {
+"i": [
+"Construction",
+"General industry",
+"Transportation & hazmat"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Equipment operator"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Powered Industrial Truck (forklift) training",
+"u": "https://www.360training.com/course/powered-industrial-truck-pit-training",
+"price": 79.99,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "Sit-down forklift (online)",
+"u": "https://www.360training.com/course/sit-down-forklift-online-safety-training",
+"price": 79.99,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-pat": {
+"i": [
+"Construction"
+],
+"t": [
+"Steel, concrete & structural",
+"Mechanical, pipe & plumbing"
+],
+"p": [
+"Worker / apprentice",
+"Journeyman / technician"
+],
+"courses": [
+{
+"p": "Ramset",
+"t": "Powder-actuated tool operator course + exam",
+"u": "https://www.ramset.com/patlicensing",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "Hilti",
+"t": "DX qualified operator training",
+"u": "https://www.hilti.com/content/hilti/W1/US/en/business/business/productivity/hilti-academy/dx-operator-training.html",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-scaffold": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power"
+],
+"t": [
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Mechanical, pipe & plumbing"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Scaffolding Competent Person",
+"u": "https://www.360training.com/course/scaffolding-competent-person-training",
+"price": 79.99,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-fall": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom"
+],
+"t": [
+"Roofing & work at height",
+"Steel, concrete & structural",
+"Telecom, tower & RF",
+"Wind, solar & BESS",
+"Electrical & utility (T&D)"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor",
+"Safety professional"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Fall Protection (construction)",
+"u": "https://www.360training.com/course/fall-protection-training",
+"price": 20.0,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "Fall Protection Competent Person",
+"u": "https://www.360training.com/course/fall-protection-competent-person-training",
+"price": 79.99,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"con-cs": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Oil & gas",
+"Environmental & remediation"
+],
+"t": [
+"Confined space & industrial",
+"Mechanical, pipe & plumbing",
+"Electrical & utility (T&D)"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Confined Space Entry, 8-hour (construction)",
+"u": "https://www.360training.com/course/confined-space-entry-training-construction",
+"price": 159.0,
+"was": 189.0,
+"auto": true
+},
+{
+"p": "360training",
+"t": "Confined Space Entry, 8-hour (general industry)",
+"u": "https://www.360training.com/course/confined-space-entry-training-general-industry",
+"price": 159.0,
+"was": 189.0,
+"auto": true
+},
+{
+"p": "360training",
+"t": "Confined Space Awareness",
+"u": "https://www.360training.com/course/confined-space-awareness-level-training",
+"price": 79.0,
+"was": null,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"GC",
+"Subcontractor"
+]
+},
+"con-silica": {
+"i": [
+"Construction",
+"Environmental & remediation"
+],
+"t": [
+"Demolition & abatement",
+"Steel, concrete & structural",
+"Excavation, trenching & civil"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Asbestos/Lead Awareness (1-hour)",
+"u": "https://www.360training.com/course/asbestoslead-awareness",
+"price": null,
+"was": null,
+"auto": true
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7215 Silica",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "Safety Training Center (St. Louis)",
+"t": "Asbestos worker initial",
+"u": "https://www.stc-stl.com/product-category/asbestos-classes/",
+"price": 575,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-nccer": {
+"i": [
+"Construction",
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Journeyman / technician",
+"Equipment operator"
+],
+"courses": [
+{
+"p": "NCCER",
+"t": "Core curriculum",
+"u": "https://www.nccer.org/craft-catalog/core/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"con-sst": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "360training",
+"t": "NYC SST 40-Hour (workers)",
+"u": "https://www.360training.com/course/nyc-sst-40-hour-site-safety-training-workers",
+"price": null,
+"was": null,
+"auto": true
+},
+{
+"p": "360training",
+"t": "NYC SST 62-Hour supervisor package",
+"u": "https://www.360training.com/course/nyc-sst-62-hour-complete-supervisor-safety-package",
+"price": null,
+"was": null,
+"auto": true
+},
+{
+"p": "NYC Department of Buildings",
+"t": "SST worker information",
+"u": "https://www.nyc.gov/site/buildings/safety/sst-worker-information.page",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "NYC Department of Buildings",
+"t": "DOB-approved course provider list",
+"u": "https://www.nyc.gov/site/buildings/safety/dob-approved-course-provider-list.page",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "ClickSafety (DOB-registered)",
+"t": "SST 40-hour worker / 62-hour supervisor",
+"u": "https://www.clicksafety.com/courses/construction/ny-specific-courses/",
+"price": 391,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-500": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Trainer",
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #500 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-500-trainer-course-in-occupational-safety-and-health-standards-for-the-construction-fpm-x402-80",
+"price": 825,
+"was": null,
+"auto": false
+},
+{
+"p": "TEEX OSHA Training Institute Education Center",
+"t": "OSH500: OSHA #500 (live online / in person)",
+"u": "https://teex.org/class/OSH500",
+"price": 750,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-501": {
+"i": [
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Trainer",
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #501 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-501-trainer-course-in-occupational-safety-and-health-standards-for-general-industry-fpm-x402-81",
+"price": 825,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-502": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #502 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-502-update-for-construction-industry-outreach-trainers-fpm-x405-37",
+"price": 600,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-503": {
+"i": [
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #503 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-503-update-for-general-industry-outreach-trainers-fpm-x405-38",
+"price": 600,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-510": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Superintendent / site manager",
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #510 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-510-occupational-safety-and-health-standards-for-the-construction-industry-fpm-x402-99",
+"price": 825,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-511": {
+"i": [
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #511 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-511-occupational-safety-and-health-standards-for-general-industry-fpm-x403-66",
+"price": 825,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-521": {
+"i": [
+"General industry",
+"Healthcare",
+"Environmental & remediation"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #521 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-521-osha-guide-to-industrial-hygiene-fpm-x402-96",
+"price": 850,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2015": {
+"i": [
+"General industry",
+"Transportation & hazmat",
+"Environmental & remediation",
+"Oil & gas"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2015 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2015-hazardous-materials-fpm-x403-02",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "TEEX OSHA Training Institute Education Center",
+"t": "OSH201: OSHA #2015 Hazardous Materials",
+"u": "https://teex.org/class/OSH201",
+"price": 700,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2045": {
+"i": [
+"General industry"
+],
+"t": [
+"Mechanical, pipe & plumbing",
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2045 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2045-machinery-and-machine-guarding-standards-fpm-x402-98",
+"price": 825,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2055": {
+"i": [
+"Construction"
+],
+"t": [
+"Cranes & rigging"
+],
+"p": [
+"Safety professional",
+"Inspector / QA",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2055 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2055-cranes-in-construction-fpm-x404-13",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #2055",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 715,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2225": {
+"i": [
+"General industry",
+"Construction",
+"Environmental & remediation",
+"Healthcare"
+],
+"t": [
+"Confined space & industrial",
+"Demolition & abatement",
+"Welding & hot work"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2225 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2225-respiratory-protection-fpm-x403-03",
+"price": 850,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2255": {
+"i": [
+"General industry",
+"Healthcare"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2255 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2255-principles-of-ergonomics-fpm-x402-97",
+"price": 825,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2264": {
+"i": [
+"General industry",
+"Construction",
+"Oil & gas"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2264 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2264-permit-required-confined-space-entry-fpm-x402-89",
+"price": 725,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-2455": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Project manager / owner's rep",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #2455 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-2455-safety-and-health-management-program-fpm-x406-86",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #2455",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 715,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-3015": {
+"i": [
+"Construction",
+"Utilities & power"
+],
+"t": [
+"Excavation, trenching & civil"
+],
+"p": [
+"Safety professional",
+"Superintendent / site manager",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #3015 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-3015-excavation-trenching-and-soil-mechanics-fpm-x403-01",
+"price": 725,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #3015",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 715,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-3085": {
+"i": [
+"Construction"
+],
+"t": [
+"Steel, concrete & structural",
+"Roofing & work at height"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #3085 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-3085-principles-of-scaffolding-fpm-x406-38",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #3085",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 715,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-3095": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS"
+],
+"p": [
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #3095 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-3095-electrical-standards-low-voltage-federal-fpm-x403-00",
+"price": 825,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #3095",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 825,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-3115": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom"
+],
+"t": [
+"Roofing & work at height",
+"Steel, concrete & structural",
+"Telecom, tower & RF",
+"Wind, solar & BESS"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #3115 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-3115-fall-protection-fpm-x404-89",
+"price": 825,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #3115",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 715,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-3365": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #3365 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-3365-healthcare-fpm-x407-15",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #3365",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 825,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5029": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "CSU Dominguez Hills OTI Education Center",
+"t": "OSHA #5029 (Region 9)",
+"u": "https://www.csudh.edu/osha/schedule/",
+"price": 315,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5039": {
+"i": [
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5039 (Region 9)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5039-cal-osha-update-for-general-industry-outreach-trainers-fpm-x405-40",
+"price": 325,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5109": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5109 (Region 9)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5109-cal-osha-standards-for-the-construction-industry-fpm-x405-11",
+"price": 825,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "Chabot-Las Positas OTI Education Center",
+"t": "OSHA #5109 (western-state residents)",
+"u": "https://osha.clpccd.org/courses/all-courses/osha-5109.php",
+"price": 820,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5119": {
+"i": [
+"General industry"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Trainer"
+],
+"courses": [
+{
+"p": "Chabot-Las Positas OTI Education Center",
+"t": "OSHA #5119 (western-state residents)",
+"u": "https://osha.clpccd.org/courses/all-courses/osha-5119.php",
+"price": 820,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5400": {
+"i": [
+"Maritime"
+],
+"t": [
+"Marine & diving"
+],
+"p": [
+"Trainer",
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5400 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5400-trainer-course-in-occupational-safety-and-health-standards-for-the-maritime-in-fpm-x404-84",
+"price": 825,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5402": {
+"i": [
+"Maritime"
+],
+"t": [
+"Marine & diving"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5402 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5402-maritime-industry-trainer-update-course-fpm-x405-62",
+"price": 725,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5410": {
+"i": [
+"Maritime"
+],
+"t": [
+"Marine & diving",
+"Welding & hot work"
+],
+"p": [
+"Safety professional",
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5410 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5410-occupational-safety-and-health-standards-for-the-maritime-industry-fpm-x405-65",
+"price": 1095,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5600": {
+"i": [
+"Construction",
+"Government",
+"Environmental & remediation"
+],
+"t": [
+"Demolition & abatement",
+"Excavation, trenching & civil"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5600 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5600-disaster-site-worker-trainer-course-fpm-x403-92",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #5600",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 825,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5602": {
+"i": [
+"Construction",
+"Government",
+"Environmental & remediation"
+],
+"t": [
+"Demolition & abatement",
+"Excavation, trenching & civil"
+],
+"p": [
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5602 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5602-update-for-disaster-site-worker-trainer-course-fpm-x404-98",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #5602",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 275,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-5810": {
+"i": [
+"Oil & gas"
+],
+"t": [
+"Confined space & industrial",
+"Welding & hot work",
+"Mechanical, pipe & plumbing"
+],
+"p": [
+"Safety professional",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #5810 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-5810-hazards-recognition-and-standards-for-on-shore-oil-and-gas-exploration-and-pro-fpm-x405-73",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "RIT OTI Education Center",
+"t": "OSHA #5810 (30 h)",
+"u": "https://www.rit.edu/academicaffairs/outreach/OSHA/courseDetails.php?course_id=286",
+"price": 895,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "North Dakota Safety Council",
+"t": "OSHA #5810",
+"u": "https://www.ndsc.org/osha-5810-hazards-based-standards-for-oil-gas-exploration-and-production/",
+"price": 850,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-6005": {
+"i": [
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #6005 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-6005-collateral-duty-course-for-other-federal-agencies-fpm-x402-95",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #6005",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 825,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-6015": {
+"i": [
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "OSHA Mid-Atlantic OTI Education Center",
+"t": "OSHA #6015 (53 h)",
+"u": "https://www.oshamidatlantic.org/course/osha-6015/osha-6015-occupational-safety-and-health-course-for-other-federal-agencies/",
+"price": 1475,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "UT Arlington OTI Education Center",
+"t": "OSHA #6015 (60 h)",
+"u": "https://web-ded.uta.edu/wconnect/ShowSchedule.awp1?Group=OS6010&Mode=GROUP",
+"price": 1250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7000": {
+"i": [
+"Healthcare"
+],
+"t": [],
+"p": [
+"Safety professional",
+"Trainer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7000 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7000-osha-training-guidelines-for-safe-patient-handling-fpm-x403-68",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7000",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7005": {
+"i": [
+"General industry",
+"Transportation & hazmat"
+],
+"t": [],
+"p": [
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7005 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7005-public-warehousing-and-storage-fpm-x404-05",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7100": {
+"i": [
+"General industry"
+],
+"t": [
+"Mechanical, pipe & plumbing"
+],
+"p": [
+"Worker / apprentice",
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7100 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7100-introduction-to-machinery-and-machine-safeguarding-fpm-x403-67",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7100",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 165,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7105": {
+"i": [
+"General industry",
+"Healthcare",
+"Fire & life safety"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7105 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7105-introduction-to-evacuation-and-emergency-planning-fpm-x404-10",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7110": {
+"i": [
+"General industry",
+"Oil & gas",
+"Utilities & power"
+],
+"t": [
+"Mechanical, pipe & plumbing"
+],
+"p": [
+"Journeyman / technician",
+"Safety professional"
+],
+"courses": [
+{
+"p": "OSHA Mid-Atlantic OTI Education Center",
+"t": "OSHA #7110 Safe Bolting (7 h)",
+"u": "https://www.oshamidatlantic.org/course/osha-7110/osha-7110-safe-bolting-principles-and-practices/",
+"price": 265,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "RIT OTI Education Center",
+"t": "OSHA #7110 Safe Bolting",
+"u": "https://www.rit.edu/academicaffairs/outreach/OSHA/courseDetails.php?course_id=285",
+"price": 295,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7115": {
+"i": [
+"General industry",
+"Utilities & power",
+"Oil & gas"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Mechanical, pipe & plumbing",
+"Confined space & industrial"
+],
+"p": [
+"Journeyman / technician",
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7115 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7115-lockout-tagout-fpm-x404-97",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7120": {
+"i": [
+"General industry"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7120 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7120-introduction-to-combustible-dust-hazards-fpm-x405-24",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7120",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7200": {
+"i": [
+"Healthcare",
+"General industry",
+"Fire & life safety"
+],
+"t": [],
+"p": [
+"Worker / apprentice",
+"Safety professional",
+"Emergency responder"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Bloodborne Pathogens",
+"u": "https://www.360training.com/course/bloodborne-pathogens-training",
+"price": 19.95,
+"was": null,
+"auto": true
+},
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7200 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7200-bloodborne-pathogen-exposure-control-fpm-x403-78",
+"price": null,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7205": {
+"i": [
+"General industry",
+"Healthcare"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7205 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7205-health-hazard-awareness-fpm-x404-03",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7210": {
+"i": [
+"Healthcare",
+"General industry"
+],
+"t": [],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7210 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7210-pandemic-illness-preparedness-fpm-x406-44",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7210",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7215": {
+"i": [
+"Construction",
+"Maritime",
+"General industry"
+],
+"t": [
+"Demolition & abatement",
+"Steel, concrete & structural",
+"Excavation, trenching & civil"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7215",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7225": {
+"i": [
+"General industry"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7225 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7225-transitioning-to-safer-chemicals-fpm-x406-16",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7225",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7230": {
+"i": [
+"Healthcare",
+"General industry"
+],
+"t": [],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7230 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7230-infectious-disease-preparedness-in-the-workplace-fpm-x407-16",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7230",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7235": {
+"i": [
+"General industry",
+"Construction"
+],
+"t": [
+"Confined space & industrial",
+"Welding & hot work",
+"Demolition & abatement"
+],
+"p": [
+"Safety professional",
+"Worker / apprentice"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7235 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7235-respiratory-protection-program-fpm-x407-14",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7235",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7300": {
+"i": [
+"General industry"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Safety professional",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7300 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7300-understanding-osha-s-permit-required-confined-space-standard-fpm-x403-97",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7300",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7400": {
+"i": [
+"General industry",
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7400 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7400-occupational-noise-exposure-standards-fpm-x403-86",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7400",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7405": {
+"i": [
+"Construction"
+],
+"t": [
+"Roofing & work at height",
+"Steel, concrete & structural"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7405 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7405-fall-hazard-awareness-for-the-construction-industry-fpm-x404-71",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7405",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"oti-7410": {
+"i": [
+"Construction",
+"Utilities & power"
+],
+"t": [
+"Excavation, trenching & civil"
+],
+"p": [
+"Foreman / supervisor",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7410 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7410-managing-excavation-standards-fpm-x404-81",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7410",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7415": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7415 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7415-construction-industry-requirements-awareness-of-major-hazards-and-prevention-fpm-x405-16",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "NSC Nebraska",
+"t": "OSHA #7415 (Omaha, 2 days)",
+"u": "https://www.safenebraska.org/course/osha-7415-construction-awareness-of-major-hazards-prevention/",
+"price": 399,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "RIT OTI Education Center",
+"t": "OSHA #7415",
+"u": "https://www.rit.edu/academicaffairs/outreach/OSHA/courseDetails.php?course_id=276",
+"price": 495,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7500": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Superintendent / site manager",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7500 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7500-introduction-to-safety-and-health-management-fpm-x403-79",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7505": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7505 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7505-introduction-to-incident-accident-investigation-fpm-x406-37",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7510": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Project manager / owner's rep",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7510 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7510-introduction-to-osha-for-small-businesses-fpm-x400-16",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Great Plains OSHA Education Center (Region 7: KS, NE, IA, MO) 2026 catalog",
+"t": "OSHA #7510",
+"u": "https://docs.bartonccc.edu/grandview/documents/bartonsafety.org/gpoec-catalog-2026.pdf",
+"price": 165,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7515": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Foreman / supervisor",
+"Safety professional",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7515 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7515-job-hazard-analysis-jha-fpm-x406-91",
+"price": 275,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"oti-7845": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "OSHA #7845 (live online / in person)",
+"u": "https://extendedstudies.ucsd.edu/osha/courses/osha-7845-recordkeeping-rule-seminar-fpm-x405-41",
+"price": 250,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"nabcep-pvip": {
+"i": [
+"Solar, wind & BESS"
+],
+"t": [
+"Wind, solar & BESS",
+"Electrical & utility (T&D)"
+],
+"p": [
+"Journeyman / technician",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "NABCEP (fee)",
+"t": "Application $125 + exam $375",
+"u": "https://www.nabcep.org/certifications/nabcep-fees/",
+"price": 500,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"nabcep-pvcms": {
+"i": [
+"Solar, wind & BESS"
+],
+"t": [
+"Wind, solar & BESS",
+"Electrical & utility (T&D)"
+],
+"p": [
+"Journeyman / technician",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "NABCEP (fee)",
+"t": "Application $125 + exam $375",
+"u": "https://www.nabcep.org/certifications/nabcep-fees/",
+"price": 500,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"nabcep-esip": {
+"i": [
+"Solar, wind & BESS"
+],
+"t": [
+"Wind, solar & BESS",
+"Electrical & utility (T&D)"
+],
+"p": [
+"Journeyman / technician",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "NABCEP (fee)",
+"t": "Application $125 + exam $375",
+"u": "https://www.nabcep.org/certifications/nabcep-fees/",
+"price": 500,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"pmi-pmp": {
+"i": [
+"Construction",
+"General industry",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Maritime",
+"Mining",
+"Transportation & hazmat",
+"Healthcare",
+"Environmental & remediation",
+"Fire & life safety",
+"Telecom",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "PMI",
+"t": "PMP certification (exam fee shown at PMI checkout)",
+"u": "https://www.pmi.org/certifications/project-management-pmp",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC"
+]
+},
+"cesswi": {
+"i": [
+"Construction",
+"Environmental & remediation",
+"Solar, wind & BESS",
+"Utilities & power",
+"Oil & gas"
+],
+"t": [
+"Excavation, trenching & civil",
+"Environmental & stormwater"
+],
+"p": [
+"Inspector / QA",
+"Foreman / supervisor",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "EnviroCert (fee)",
+"t": "CESSWI application $370 + exam bundle $345",
+"u": "https://envirocert.org/cesswi/become-a-cesswi-requirements-fees-processes/",
+"price": 715,
+"was": null,
+"auto": false
+},
+{
+"p": "360training",
+"t": "Stormwater Discharges and Permits in Construction (2 h)",
+"u": "https://www.360training.com/course/stormwater-discharges-and-permits-construction",
+"price": 90,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"aci-cftt": {
+"i": [
+"Construction"
+],
+"t": [
+"Steel, concrete & structural"
+],
+"p": [
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "ACI",
+"t": "Field Testing Technician Grade I: exams run by local sponsoring groups",
+"u": "https://www.concrete.org/certification/certificationprograms.aspx?m=details&pgm=Field%20Concrete%20Testing&cert=Concrete%20Field%20Testing%20Technician%E2%80%94Grade%20I",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "ACI Kansas",
+"t": "Field Testing Technician Grade I written + performance exams",
+"u": "https://acikansas.org/Concrete_Field_Testing_Technician_Grade_I",
+"price": 325,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC"
+]
+},
+"nicet-fas": {
+"i": [
+"Fire & life safety",
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)"
+],
+"p": [
+"Journeyman / technician",
+"Engineer",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "NICET (fee)",
+"t": "Level I application / test fee (Level II $325, III $380, IV $435)",
+"u": "https://www.nicet.org/main-navigation-tree/certification-programs/fire-protection-building-systems/fire-alarm-systems/",
+"price": 235,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"nerc-soc": {
+"i": [
+"Utilities & power"
+],
+"t": [
+"Electrical & utility (T&D)"
+],
+"p": [
+"Equipment operator",
+"Engineer"
+],
+"courses": [
+{
+"p": "NERC (fees)",
+"t": "System Operator exam $700 (renewal $475 every 3 years)",
+"u": "https://www.nerc.com/globalassets/programs/system-operator-certification--continuing-education/system-operator-certification-fee-schedule_effective-jan_1_2024.pdf",
+"price": 700,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "NERC",
+"t": "System Operator Certification & Credential Maintenance",
+"u": "https://www.nerc.com/programs/system-operator-certification--credential-maintenance",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"sel-u": {
+"i": [
+"Utilities & power",
+"Solar, wind & BESS"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Wind, solar & BESS"
+],
+"p": [
+"Engineer",
+"Journeyman / technician"
+],
+"courses": [
+{
+"p": "SEL University",
+"t": "eRLY 101 Introduction to SEL relays (1.5 h)",
+"u": "https://selinc.com/selu/courses/erly/101/",
+"price": 0,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "SEL University",
+"t": "CBT 751 SEL-751 feeder relay eLearning (3 h)",
+"u": "https://selinc.com/selu/courses/cbt/751/",
+"price": 200,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "SEL University",
+"t": "TST 103 SEL feeder relay testing (3 days, hands-on)",
+"u": "https://selinc.com/selu/courses/tst/103/",
+"price": 1650,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"osha-shf": {
+"i": [
+"Construction",
+"General industry",
+"Maritime"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "UC San Diego OSHA Training Institute Education Center",
+"t": "Safety & Health Fundamentals certificate program (courses priced separately; $95 processing fee per specialization)",
+"u": "https://extendedstudies.ucsd.edu/osha/certificate-programs/safety-and-health-fundamentals",
+"price": 95,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"epa-rrp": {
+"i": [
+"Construction",
+"Environmental & remediation"
+],
+"t": [
+"Demolition & abatement",
+"Roofing & work at height"
+],
+"p": [
+"Foreman / supervisor",
+"Journeyman / technician"
+],
+"courses": [
+{
+"p": "EPA",
+"t": "Find an EPA-accredited RRP training provider",
+"u": "https://www.epa.gov/lead/rrp-program-training-providers",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "Zack Academy (Missouri classes)",
+"t": "Lead Renovator (RRP) initial",
+"u": "https://www.zackacademy.com/location/us/mo",
+"price": 235,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"epa-ahera": {
+"i": [
+"Construction",
+"Environmental & remediation"
+],
+"t": [
+"Demolition & abatement",
+"Environmental & stormwater"
+],
+"p": [
+"Worker / apprentice",
+"Superintendent / site manager",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "Missouri DNR",
+"t": "Asbestos occupation certification (Missouri fees)",
+"u": "https://dnr.mo.gov/air/business-industry/asbestos/occupation-certification",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Safety Training Center (St. Louis)",
+"t": "Asbestos worker initial",
+"u": "https://www.stc-stl.com/product-category/asbestos-classes/",
+"price": 575,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"dot-hazmat": {
+"i": [
+"Transportation & hazmat",
+"General industry",
+"Oil & gas"
+],
+"t": [
+"Confined space & industrial"
+],
+"p": [
+"Worker / apprentice",
+"Equipment operator"
+],
+"courses": [
+{
+"p": "360training",
+"t": "DOT Hazmat General Awareness (49 CFR 172.704)",
+"u": "https://www.360training.com/course/dot-hazmat-general-awareness-training",
+"price": 53.0,
+"was": 79.0,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"msha-46": {
+"i": [
+"Mining"
+],
+"t": [
+"Excavation, trenching & civil",
+"Blasting & explosives"
+],
+"p": [
+"Worker / apprentice",
+"Equipment operator",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "360training",
+"t": "MSHA New Miner Package (Part 46, 24-hour)",
+"u": "https://www.360training.com/course/msha-new-miner-package-part-46-24-hour",
+"price": 269.95,
+"was": 309.95,
+"auto": true
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"fmcsa-eldt": {
+"i": [
+"Transportation & hazmat",
+"Construction"
+],
+"t": [],
+"p": [
+"Equipment operator"
+],
+"courses": [
+{
+"p": "FMCSA",
+"t": "Training Provider Registry (check the school is listed)",
+"u": "https://tpr.fmcsa.dot.gov/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Midwest Technical Institute (Springfield/Republic, MO)",
+"t": "16-day CDL course (theory + behind-the-wheel)",
+"u": "https://www.midwesttech.edu/programs/cdl-training/",
+"price": 4250,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"bcsp-stsc": {
+"i": [
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Cranes & rigging",
+"Excavation, trenching & civil",
+"Steel, concrete & structural",
+"Roofing & work at height",
+"Welding & hot work",
+"Demolition & abatement",
+"Confined space & industrial",
+"Marine & diving",
+"Blasting & explosives",
+"Wind, solar & BESS",
+"Mechanical, pipe & plumbing",
+"Environmental & stormwater"
+],
+"p": [
+"Foreman / supervisor",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "BCSP (fee)",
+"t": "STSC application + exam",
+"u": "https://www.bcsp.org/credentials-at-a-glance",
+"price": 293,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"cpesc": {
+"i": [
+"Construction",
+"Environmental & remediation",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"General industry",
+"Mining",
+"Government"
+],
+"t": [
+"Environmental & stormwater",
+"Excavation, trenching & civil"
+],
+"p": [
+"Engineer",
+"Inspector / QA",
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "EnviroCert (fee)",
+"t": "CPESC application fee",
+"u": "https://envirocert.org/cpesc/cpesc-requirements-fees-processes/",
+"price": 375,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "EnviroCert (fee)",
+"t": "CPESC exam bundle (Prometric)",
+"u": "https://envirocert.org/cpesc/cpesc-requirements-fees-processes/",
+"price": 400,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"cpswq": {
+"i": [
+"Environmental & remediation",
+"General industry",
+"Utilities & power",
+"Oil & gas",
+"Government",
+"Construction"
+],
+"t": [
+"Environmental & stormwater"
+],
+"p": [
+"Engineer",
+"Inspector / QA",
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "EnviroCert (fee)",
+"t": "CPSWQ application fee",
+"u": "https://envirocert.org/cpswq/cpswq-requirements-fees-processes/",
+"price": 375,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "EnviroCert (fee)",
+"t": "CPSWQ exam bundle (Prometric)",
+"u": "https://envirocert.org/cpswq/cpswq-requirements-fees-processes/",
+"price": 400,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"cisec": {
+"i": [
+"Construction",
+"Environmental & remediation",
+"Utilities & power",
+"Solar, wind & BESS",
+"Oil & gas",
+"Mining",
+"Government"
+],
+"t": [
+"Environmental & stormwater",
+"Excavation, trenching & civil"
+],
+"p": [
+"Inspector / QA",
+"Foreman / supervisor",
+"Superintendent / site manager"
+],
+"courses": [
+{
+"p": "Ecopliant (CISEC)",
+"t": "CISEC qualifications and exam",
+"u": "https://ecopliant.org/cisec/exam-information/qualifications-united-states/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Ecopliant (fee)",
+"t": "CISEC annual renewal",
+"u": "https://ecopliant.org/product/cisec-us-certification-renewal/",
+"price": 100,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"qsd-qsp": {
+"i": [
+"Construction",
+"Environmental & remediation"
+],
+"t": [
+"Environmental & stormwater",
+"Excavation, trenching & civil"
+],
+"p": [
+"Engineer",
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "CASQA",
+"t": "QSD / QSP overview (California CGP)",
+"u": "https://www.casqa.org/training/cgp-training/qsd-qsp-overview",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "CASQA (fee)",
+"t": "QSD / QSP exam registration",
+"u": "https://www.casqa.org/training/cgp-training/qsd-qsp-overview",
+"price": 155,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC"
+]
+},
+"nrep-rem": {
+"i": [
+"Environmental & remediation",
+"General industry",
+"Utilities & power",
+"Oil & gas",
+"Government",
+"Healthcare"
+],
+"t": [
+"Environmental & stormwater"
+],
+"p": [
+"Project manager / owner's rep",
+"Safety professional",
+"Engineer"
+],
+"courses": [
+{
+"p": "NREP (fee)",
+"t": "REM application fee",
+"u": "https://www.nrep.org/Certificate/CertificateDetails/113",
+"price": 175,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"nrep-cescp": {
+"i": [
+"Environmental & remediation",
+"General industry",
+"Construction",
+"Government"
+],
+"t": [
+"Environmental & stormwater"
+],
+"p": [
+"Inspector / QA",
+"Safety professional"
+],
+"courses": [
+{
+"p": "NREP (fee)",
+"t": "CESCP application fee",
+"u": "https://www.nrep.org/Certificate/CertificateDetails/28",
+"price": 175,
+"was": null,
+"auto": false,
+"kind": "fee"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"rcra-training": {
+"i": [
+"General industry",
+"Environmental & remediation",
+"Oil & gas",
+"Healthcare",
+"Transportation & hazmat",
+"Utilities & power",
+"Construction"
+],
+"t": [
+"Environmental & stormwater",
+"Demolition & abatement",
+"Confined space & industrial"
+],
+"p": [
+"Worker / apprentice",
+"Foreman / supervisor",
+"Safety professional"
+],
+"courses": [
+{
+"p": "360training",
+"t": "RCRA Hazardous Waste Training (identifying hazardous wastes, 4 h)",
+"u": "https://www.360training.com/course/rcra-identifying-hazardous-wastes",
+"price": 139.99,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "360training",
+"t": "RCRA 8-Hour Hazardous Waste Annual Refresher",
+"u": "https://www.360training.com/course/rcra-8-hour-refresher",
+"price": 119.99,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "360training",
+"t": "Environmental Compliance Package (RCRA, NPDES, CAA, CWA)",
+"u": "https://www.360training.com/course/environmental-compliance-package",
+"price": 325,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"spcc-training": {
+"i": [
+"Utilities & power",
+"Oil & gas",
+"General industry",
+"Transportation & hazmat",
+"Solar, wind & BESS",
+"Construction",
+"Environmental & remediation"
+],
+"t": [
+"Environmental & stormwater",
+"Mechanical, pipe & plumbing",
+"Electrical & utility (T&D)"
+],
+"p": [
+"Worker / apprentice",
+"Equipment operator",
+"Foreman / supervisor"
+],
+"courses": [
+{
+"p": "EPA",
+"t": "SPCC rule: plans, inspections, training",
+"u": "https://www.epa.gov/oil-spills-prevention-and-preparedness-regulations/spill-prevention-control-and-countermeasure-11",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "360training",
+"t": "The Clean Water Act and Day-to-Day Requirements",
+"u": "https://www.360training.com/course/clean-water-act-and-day-day-requirements",
+"price": 95,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"GC",
+"Subcontractor"
+]
+},
+"faa-107": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom",
+"Environmental & remediation",
+"Oil & gas",
+"Government"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Wind, solar & BESS",
+"Roofing & work at height",
+"Excavation, trenching & civil",
+"Steel, concrete & structural"
+],
+"p": [
+"Equipment operator",
+"Inspector / QA",
+"Engineer",
+"Project manager / owner's rep",
+"Safety professional"
+],
+"courses": [
+{
+"p": "FAA",
+"t": "Become a drone pilot (Part 107)",
+"u": "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "FAA (fee)",
+"t": "Knowledge test fee (paid to the PSI test center)",
+"u": "https://www.faa.gov/faq/how-much-does-it-cost-get-remote-pilot-certificate",
+"price": 175,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "FAA",
+"t": "IACRA: apply for the remote pilot certificate",
+"u": "https://iacra.faa.gov/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Pilot Institute",
+"t": "Part 107 Remote Pilot course (lifetime access)",
+"u": "https://pilotinstitute.com/course/part-107-remote-pilot/",
+"price": 159,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"faa-trust": {
+"i": [
+"Construction",
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom",
+"General industry"
+],
+"t": [],
+"p": [
+"Worker / apprentice"
+],
+"courses": [
+{
+"p": "FAA",
+"t": "TRUST recreational drone test (free from every approved administrator)",
+"u": "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates",
+"price": 0,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Pilot Institute (FAA-approved administrator)",
+"t": "Take TRUST",
+"u": "https://trust.pilotinstitute.com/",
+"price": 0,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"suas-inspect": {
+"i": [
+"Utilities & power",
+"Solar, wind & BESS",
+"Telecom",
+"Construction"
+],
+"t": [
+"Electrical & utility (T&D)",
+"Telecom, tower & RF",
+"Wind, solar & BESS",
+"Roofing & work at height"
+],
+"p": [
+"Equipment operator",
+"Inspector / QA",
+"Engineer"
+],
+"courses": [
+{
+"p": "FAA",
+"t": "Part 107 waivers (apply through FAA AIS)",
+"u": "https://www.faa.gov/uas/commercial_operators/part_107_waivers",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "FAA",
+"t": "Airspace authorizations (DroneZone / LAANC)",
+"u": "https://www.faa.gov/uas/commercial_operators/part_107_airspace_authorizations",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Monroe Infrared (ITC-authorized)",
+"t": "Level I sUAS thermography (virtual, 4 days)",
+"u": "https://monroeinfrared.com/event/virtual-suas-level-1-certification/",
+"price": 2095,
+"was": null,
+"auto": false,
+"kind": "course"
+},
+{
+"p": "DARTdrones",
+"t": "Aerial drone inspections workshop (solar, wind, thermal; virtual)",
+"u": "https://www.dartdrones.com/workshops/aerial-inspections-virtual-training/",
+"price": 780,
+"was": null,
+"auto": false,
+"kind": "course"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"cdl-license": {
+"i": [
+"Construction",
+"Transportation & hazmat",
+"Mining",
+"Utilities & power",
+"General industry",
+"Oil & gas"
+],
+"t": [],
+"p": [
+"Equipment operator"
+],
+"courses": [
+{
+"p": "Missouri DOR",
+"t": "Commercial driver license steps",
+"u": "https://www.dor.mo.gov/driver-license/issuance/commercial/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "Missouri DOR",
+"t": "Missouri CDL manual",
+"u": "https://dor.mo.gov/forms/CDL%20Manual.pdf",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "TSA (fee)",
+"t": "Hazmat endorsement security threat assessment",
+"u": "https://www.tsa.gov/for-industry/hazmat-endorsement",
+"price": 88.25,
+"was": null,
+"auto": false,
+"kind": "fee"
+},
+{
+"p": "FMCSA",
+"t": "Find a certified DOT medical examiner",
+"u": "https://nationalregistry.fmcsa.dot.gov/search",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+},
+{
+"p": "FMCSA",
+"t": "ELDT Training Provider Registry",
+"u": "https://tpr.fmcsa.dot.gov/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"ihmm-chmm": {
+"i": [
+"Environmental & remediation",
+"Transportation & hazmat",
+"General industry",
+"Oil & gas"
+],
+"t": [
+"Confined space & industrial",
+"Environmental & stormwater"
+],
+"p": [
+"Safety professional",
+"Project manager / owner's rep"
+],
+"courses": [
+{
+"p": "IHMM (fee)",
+"t": "CHMM application $175 + exam $360",
+"u": "https://ihmm.org/chmm/",
+"price": 535,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+]
+},
+"atssa-flagger": {
+"i": [
+"Construction",
+"Utilities & power",
+"Telecom"
+],
+"t": [
+"Excavation, trenching & civil"
+],
+"p": [
+"Worker / apprentice"
+],
+"courses": [
+{
+"p": "360training",
+"t": "Traffic Control Flagger (online; not the ATSSA card)",
+"u": "https://www.360training.com/course/traffic-control-flagger-training-course",
+"price": 79.99,
+"was": null,
+"auto": true
+},
+{
+"p": "ATSSA",
+"t": "ATSSA Flagger certification courses",
+"u": "https://www.atssa.com/training-certification/featured-courses/flagger-courses/",
+"price": null,
+"was": null,
+"auto": false
+}
+],
+"r": [
+"GC",
+"Subcontractor"
+]
+},
+"aws-cwi": {
+"i": [
+"Construction",
+"General industry",
+"Oil & gas",
+"Maritime"
+],
+"t": [
+"Welding & hot work",
+"Steel, concrete & structural"
+],
+"p": [
+"Inspector / QA"
+],
+"courses": [
+{
+"p": "AWS (fees)",
+"t": "CWI exams, seminars and packages: AWS program price list",
+"u": "https://www.aws.org/certification-and-education/program-price-list/",
+"price": null,
+"was": null,
+"auto": false
+},
+{
+"p": "AWS",
+"t": "Certified Welding Inspector program",
+"u": "https://www.aws.org/certification-and-education/professional-certification/certified-welding-inspector/",
+"price": null,
+"was": null,
+"auto": false,
+"kind": "official"
+}
+],
+"r": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC"
+]
+}
+},
+"roles": [
+"Owner",
+"Owner's rep",
+"EPC",
+"GC",
+"Subcontractor"
+],
+"roleHelp": {
+"Owner": "Owns the project or the plant. Host employer to the contractors (tells them the hazards, permit spaces, lockout and process rules: 1910.146(c)(8), 1910.147(f)(2), 1910.119(h), 1910.269(a)(3)); usually holds the environmental permits (stormwater, SPCC, waste).",
+"Owner's rep": "Acts for the owner: oversight, audits, reviewing contractors' plans, permits and incident reports. Not usually the controlling employer, but OSHA can treat anyone with authority over site safety as one (CPL 02-00-124).",
+"EPC": "Engineers, buys and builds. Usually the controlling employer (CPL 02-00-124) and the designer: signs the designs OSHA reserves for a qualified person or registered engineer, writes the site plans (safety, lift, SWPPP).",
+"GC": "General contractor: the controlling employer on site (CPL 02-00-124). Site safety plan, orientations, inspections, permits, competent persons, and day-to-day stormwater permit operator (2022 CGP).",
+"Subcontractor": "Does the work with its own crew: the creating / exposing / correcting employer (CPL 02-00-124). Trains and protects its own people, writes its JHAs and permits for its work, and tells the GC about hazards it finds (e.g. 1926.1203(h))."
+},
+"ladders": {
+"Construction": {
+"Owner": [
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"cesswi",
+3,
+"The owner is usually a stormwater permit operator (2022 CGP)"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+],
+[
+"cpesc",
+4,
+"Reviewing SWPPPs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"The CGP requires trained stormwater inspectors (2022 CGP Parts 4.1 / 6.3); CISEC or CESSWI is the usual proof"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"General industry": {
+"Owner": [
+[
+"rcra-training",
+1,
+"If you generate hazardous waste (40 CFR 262.17(a)(7) / 262.16(b)(9)(iii))"
+],
+[
+"spcc-training",
+1,
+"If you store more than 1,320 gal of oil aboveground (40 CFR 112.7(f))"
+],
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"oti-7845",
+3,
+"Recordkeeping"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"bcsp-csp",
+3,
+"Plant safety lead"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+]
+],
+"Subcontractor": [
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Utilities & power": {
+"Owner": [
+[
+"el-qualified",
+1,
+"Your own line and station workers must be trained as qualified (1910.269(a)(2))"
+],
+[
+"nerc-soc",
+1,
+"System operators on the bulk electric system (NERC PER-003)"
+],
+[
+"spcc-training",
+1,
+"Substations with oil-filled equipment over 1,320 gal (40 CFR 112.7(f))"
+],
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"el-70e",
+2,
+"Anyone entering energized areas"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"oti-3095",
+3,
+"Electrical safety staff"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+],
+[
+"sel-u",
+4,
+"Protection engineers"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"el-70e",
+2,
+"Entering switchgear, substations and energized areas"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+],
+[
+"el-neta",
+4,
+"Reviewing test reports"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"el-70e",
+2,
+"Engineers in energized areas"
+],
+[
+"el-neta",
+2,
+"Testing and commissioning"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+],
+[
+"sel-u",
+3,
+"Relay and protection settings"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"Field crews of two or more need two people trained in first aid and CPR (1910.269(b)(1))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"The CGP requires trained stormwater inspectors (2022 CGP Parts 4.1 / 6.3); CISEC or CESSWI is the usual proof"
+],
+[
+"el-70e",
+2,
+"Supervisors near energized work"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+]
+],
+"Subcontractor": [
+[
+"el-firstaid",
+1,
+"Field crews: first aid and CPR trained people (1910.269(b)(1))"
+],
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"el-lineman",
+1,
+"Line workers must be trained as qualified (1910.269(a)(2))"
+],
+[
+"el-qualified",
+1,
+"Anyone working on or near exposed energized parts (1910.332(a))"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"el-70e",
+2,
+"Electricians in industrial settings"
+],
+[
+"cdl-license",
+2,
+"Line trucks and digger derricks need Class A or B"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+],
+[
+"faa-107",
+3,
+"Drone line and substation inspections"
+]
+]
+},
+"Solar, wind & BESS": {
+"Owner": [
+[
+"el-70e",
+2,
+"O&M staff in inverters and switchgear"
+],
+[
+"spcc-training",
+2,
+"Substation transformer oil over 1,320 gal (40 CFR 112)"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"nabcep-pvcms",
+3,
+"O&M and commissioning"
+],
+[
+"cesswi",
+3,
+"Stormwater permit operator on land disturbance"
+],
+[
+"faa-107",
+3,
+"Drone thermal inspections"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+],
+[
+"suas-inspect",
+4,
+"Thermography"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"el-70e",
+2,
+"Escort-free entry to energized areas"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"nabcep-pvip",
+3,
+"Reviewing PV installations"
+],
+[
+"cisec",
+3,
+"Stormwater oversight"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"nabcep-pvip",
+2,
+"PV installation lead"
+],
+[
+"el-70e",
+2,
+"Energized work"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+],
+[
+"nabcep-esip",
+3,
+"Battery storage"
+],
+[
+"nabcep-pvcms",
+3,
+"Commissioning"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"Stormwater inspections"
+],
+[
+"el-70e",
+2,
+"Supervisors near energized equipment"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"el-qualified",
+1,
+"Electricians on DC and AC systems (1910.332(a))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"el-70e",
+2,
+"Energized work"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+],
+[
+"nabcep-pvip",
+3,
+"PV installers"
+],
+[
+"nabcep-esip",
+3,
+"Battery installers"
+]
+]
+},
+"Oil & gas": {
+"Owner": [
+[
+"spcc-training",
+1,
+"Oil-handling personnel (40 CFR 112.7(f))"
+],
+[
+"rcra-training",
+1,
+"If you generate hazardous waste (40 CFR 262.17(a)(7))"
+],
+[
+"dot-hazmat",
+1,
+"Shipping or offering hazmat (49 CFR 172.704)"
+],
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"ihmm-chmm",
+3,
+"Hazmat program lead"
+],
+[
+"nrep-rem",
+3,
+"Environmental manager"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"oti-5810",
+3,
+"Oil and gas hazards and standards"
+],
+[
+"spcc-training",
+3,
+"Overseeing tank and fuel work"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+],
+[
+"oti-5810",
+3,
+"Oil and gas hazards"
+],
+[
+"aws-cwi",
+3,
+"Pipe welding QA"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"The CGP requires trained stormwater inspectors (2022 CGP Parts 4.1 / 6.3); CISEC or CESSWI is the usual proof"
+],
+[
+"spcc-training",
+2,
+"Fuel storage on site"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+],
+[
+"oti-5810",
+3,
+"Oil and gas hazards"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"Entering tanks and vessels (1926.1207(a))"
+],
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"dot-hazmat",
+1,
+"Drivers and anyone who ships hazmat (49 CFR 172.704)"
+],
+[
+"cdl-license",
+1,
+"Driving trucks over 26,001 lb or placarded hazmat (49 CFR 383)"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Maritime": {
+"Owner": [
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"out-m10",
+2,
+"Shipyard and marine terminal work"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-m10",
+2,
+"Shipyard and marine terminal work"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-m10",
+2,
+"Shipyard and marine terminal work"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-m10",
+2,
+"Shipyard and marine terminal work"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+]
+],
+"Subcontractor": [
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"out-m10",
+2,
+"Shipyard and marine terminal work"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Mining": {
+"Owner": [
+[
+"msha-46",
+1,
+"Mine operators must train their miners (30 CFR Part 46 for sand, gravel and stone; Part 48 for other mines)"
+],
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"msha-46",
+1,
+"Anyone at a mine needs at least site-specific hazard awareness training (30 CFR 46.11)"
+],
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"msha-46",
+1,
+"Contractors at mines must be trained (30 CFR Part 46 / 48)"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"msha-46",
+1,
+"Contractors at mines must be trained (30 CFR Part 46 / 48)"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+]
+],
+"Subcontractor": [
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"msha-46",
+1,
+"Contractors at mines must be trained (30 CFR Part 46 / 48)"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Transportation & hazmat": {
+"Owner": [
+[
+"dot-hazmat",
+1,
+"Hazmat employees: shippers, loaders, drivers (49 CFR 172.704)"
+],
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"spcc-training",
+2,
+"Fuel storage over 1,320 gal"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"ihmm-chmm",
+3,
+"Hazmat program lead"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"dot-hazmat",
+3,
+"Reviewing hazmat shipping"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"dot-hazmat",
+2,
+"Shipping equipment with hazmat (batteries, fuel)"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"atssa-flagger",
+2,
+"Work zones: many state DOTs require certified flaggers"
+],
+[
+"dot-hazmat",
+2,
+"Shipping hazmat"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+]
+],
+"Subcontractor": [
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"dot-hazmat",
+1,
+"Hazmat employees (49 CFR 172.704)"
+],
+[
+"cdl-license",
+1,
+"Commercial vehicles (49 CFR 383)"
+],
+[
+"fmcsa-eldt",
+1,
+"Before a first CDL Class A / B skills test (49 CFR 380)"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"atssa-flagger",
+2,
+"Flaggers"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Healthcare": {
+"Owner": [
+[
+"oti-7200",
+1,
+"Staff exposed to blood must be trained (1910.1030(g)(2))"
+],
+[
+"rcra-training",
+1,
+"Pharmaceutical and chemical waste generators (40 CFR 262.17(a)(7))"
+],
+[
+"out-g30",
+2,
+"Supervisors and safety staff"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"oti-511",
+3,
+"Safety staff"
+],
+[
+"oti-2264",
+3,
+"Host for contractors entering permit spaces"
+],
+[
+"oti-7230",
+3,
+"Infectious disease preparedness"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"out-g30",
+3,
+"Overseeing work inside an operating plant"
+],
+[
+"oti-7200",
+3,
+"Construction in patient areas"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"out-g30",
+3,
+"Engineers working inside operating plants"
+],
+[
+"oti-7200",
+3,
+"Work in patient areas"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"oti-7200",
+2,
+"Crews in patient areas"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"out-g30",
+3,
+"Supervisors working inside operating plants"
+]
+],
+"Subcontractor": [
+[
+"con-forklift",
+1,
+"If you drive forklifts (1910.178(l))"
+],
+[
+"oti-7200",
+1,
+"If your people may contact blood (1910.1030(g)(2))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-g10",
+2,
+"Expected for plant contractors"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Environmental & remediation": {
+"Owner": [
+[
+"rcra-training",
+1,
+"Hazardous waste generators (40 CFR 262.17(a)(7))"
+],
+[
+"nrep-rem",
+2,
+"Environmental manager"
+],
+[
+"ihmm-chmm",
+2,
+"Hazmat program lead"
+],
+[
+"spcc-training",
+2,
+"Oil storage over 1,320 gal"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"abih-cih",
+3,
+"Exposure assessments"
+],
+[
+"cpswq",
+3,
+"Stormwater programs"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"hazwoper-24",
+1,
+"Occasional visits to a HAZWOPER site for a limited task: 24 hours (1910.120(e)(3))"
+],
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"cisec",
+3,
+"Stormwater oversight"
+],
+[
+"cpesc",
+3,
+"Reviewing SWPPPs"
+],
+[
+"nrep-rem",
+3,
+"Environmental oversight"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"hazwoper-40",
+1,
+"Site staff at HAZWOPER cleanup sites (1910.120(e)(3))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"cpesc",
+2,
+"SWPPP preparer"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"nrep-rem",
+3,
+"Environmental manager"
+],
+[
+"qsd-qsp",
+4,
+"Required on California sites"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"hazwoper-40",
+1,
+"Supervisors and workers on HAZWOPER sites (1910.120(e)(3))"
+],
+[
+"epa-ahera",
+1,
+"Asbestos jobs need a trained supervisor on site (40 CFR 61.145(c)(8))"
+],
+[
+"rcra-training",
+1,
+"If you handle hazardous waste (40 CFR 262.17(a)(7))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"Stormwater inspections"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"Silica dust work (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"hazwoper-40",
+1,
+"Workers at cleanup sites (1910.120(e)(3))"
+],
+[
+"epa-ahera",
+1,
+"Asbestos abatement workers and supervisors need EPA / state accreditation (40 CFR 763 Subpart E, Appendix C)"
+],
+[
+"epa-rrp",
+1,
+"Renovating pre-1978 homes and child-occupied buildings (40 CFR 745)"
+],
+[
+"dot-hazmat",
+1,
+"Shipping waste (49 CFR 172.704)"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Fire & life safety": {
+"Owner": [
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"nicet-fas",
+3,
+"Reviewing fire alarm work"
+],
+[
+"oti-7105",
+3,
+"Emergency action plans"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+],
+[
+"nicet-fas",
+4,
+"Reviewing fire alarm submittals"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"nicet-fas",
+2,
+"Many authorities having jurisdiction require NICET for fire alarm design"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"The CGP requires trained stormwater inspectors (2022 CGP Parts 4.1 / 6.3); CISEC or CESSWI is the usual proof"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+],
+[
+"nicet-fas",
+3,
+"Fire alarm coordination"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"nicet-fas",
+2,
+"Fire alarm installers and technicians (often required by the AHJ)"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+},
+"Telecom": {
+"Owner": [
+[
+"con-fall",
+1,
+"If your staff climb (1926.503(a))"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"out-c30",
+3,
+"Staff who walk the site"
+],
+[
+"faa-107",
+3,
+"Drone tower inspections"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"con-fall",
+2,
+"If you climb to inspect"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"con-rigger",
+2,
+"Hoisting plans"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Safety staff who write the site safety program"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"Crews exposed to falls (1926.503(a))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"The CGP requires trained stormwater inspectors (2022 CGP Parts 4.1 / 6.3); CISEC or CESSWI is the usual proof"
+],
+[
+"con-rigger",
+2,
+"Hoisting"
+],
+[
+"oti-510",
+3,
+"Safety staff"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"Tower climbers (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"Rigging crane hoists (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+],
+[
+"faa-107",
+3,
+"Drone inspections"
+]
+]
+},
+"Government": {
+"Owner": [
+[
+"oti-6005",
+1,
+"Federal agencies: collateral-duty safety staff must be trained (29 CFR 1960.58)"
+],
+[
+"out-c30",
+2,
+"Project oversight staff"
+],
+[
+"oti-2455",
+3,
+"Running a safety and health program and holding contractors to it"
+],
+[
+"pmi-pmp",
+4,
+"Project controls"
+],
+[
+"oti-7845",
+4,
+"Your own OSHA 300 log; reviewing contractors' logs"
+]
+],
+"Owner's rep": [
+[
+"pmi-pmp",
+2,
+"Standard credential for project managers and owner's reps"
+],
+[
+"out-c30",
+2,
+"Owners and GCs expect it of anyone overseeing construction"
+],
+[
+"bcsp-stsc",
+3,
+"Shows you can oversee contractor safety"
+],
+[
+"oti-2455",
+3,
+"Judging contractors' safety programs"
+],
+[
+"cesswi",
+3,
+"Stormwater is a large owner risk on land disturbance"
+],
+[
+"oti-6005",
+3,
+"Federal collateral-duty safety"
+],
+[
+"oti-7505",
+4,
+"Reviewing contractors' incident investigations"
+],
+[
+"oti-7845",
+4,
+"Reviewing OSHA logs and rates in prequalification"
+]
+],
+"EPC": [
+[
+"con-qualified",
+1,
+"Designs OSHA reserves for a qualified person or registered engineer (e.g. 1926.652(b)(4), 1926.502(d)(8))"
+],
+[
+"pmi-pmp",
+2,
+"Project managers"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Supervisors and engineers on site"
+],
+[
+"bcsp-csp",
+3,
+"Corporate / program safety lead"
+],
+[
+"oti-510",
+3,
+"Federal projects (EM 385-1-1 sites)"
+],
+[
+"cpesc",
+3,
+"The qualified SWPPP preparer on many permits"
+]
+],
+"GC": [
+[
+"el-firstaid",
+1,
+"When no clinic or hospital is near the site, someone on site must be trained in first aid (1926.50(c))"
+],
+[
+"con-cp",
+1,
+"Competent persons are required for excavations, scaffolds and more (1926.651(k), 1926.451(f)(3))"
+],
+[
+"bcsp-stsc",
+2,
+"Superintendents and foremen"
+],
+[
+"bcsp-chst",
+2,
+"Site safety managers"
+],
+[
+"out-c30",
+2,
+"Superintendents and foremen (many owners require it)"
+],
+[
+"cisec",
+2,
+"The CGP requires trained stormwater inspectors (2022 CGP Parts 4.1 / 6.3); CISEC or CESSWI is the usual proof"
+],
+[
+"oti-510",
+3,
+"Federal projects"
+],
+[
+"oti-7505",
+3,
+"Running incident investigations"
+],
+[
+"oti-7845",
+3,
+"Keeping the OSHA 300 log"
+],
+[
+"cesswi",
+3,
+"Stormwater inspector alternative"
+]
+],
+"Subcontractor": [
+[
+"con-cp",
+1,
+"If your crew digs, builds scaffolds or does other work that needs a competent person (1926.651(k), 1926.451(f)(3))"
+],
+[
+"con-fall",
+1,
+"If your people are exposed to falls (1926.503(a))"
+],
+[
+"con-mewp",
+1,
+"If you run aerial lifts (1926.454(a))"
+],
+[
+"con-scaffold",
+1,
+"If you work on scaffolds (1926.454(b))"
+],
+[
+"con-crane",
+1,
+"If you operate cranes (1926.1427(a))"
+],
+[
+"con-rigger",
+1,
+"If you rig loads for cranes (1926.1425(c))"
+],
+[
+"con-signal",
+1,
+"If you signal cranes (1926.1428(a))"
+],
+[
+"con-silica",
+1,
+"If your work makes silica dust (1926.1153(i))"
+],
+[
+"con-cs",
+1,
+"If you enter confined spaces (1926.1207(a))"
+],
+[
+"el-firstaid",
+2,
+"Crews working away from clinics"
+],
+[
+"out-c10",
+2,
+"Expected on most sites; Missouri public works require it by law (RSMo 292.675)"
+],
+[
+"bcsp-stsc",
+3,
+"Foremen who run the crew's safety"
+]
+]
+}
+}
+}
