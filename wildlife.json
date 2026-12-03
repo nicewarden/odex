@@ -1,0 +1,3348 @@
+{
+"source": "Sightings: GBIF.org occurrence data (CC0 / CC BY). First aid: ODEX's summary of CDC / NIOSH guidance (U.S. government).",
+"poison": "U.S. Poison Control: 1-800-222-1222 · Emergency: 911 (U.S./Canada), 112 (Europe and most countries), 999 (UK), 000 (Australia)",
+"fa": {
+"snake": [
+"Call 911 right away. Note the time of the bite.",
+"Keep the person calm and still; moving spreads venom.",
+"Keep the bite at or a little below heart level. Remove rings, watches and tight clothing before swelling starts.",
+"Cover the bite with a clean, dry dressing.",
+"Do NOT cut the bite, suck out venom, use a tourniquet, apply ice or soak it in water, or give alcohol or caffeine.",
+"Don't try to catch or kill the snake; a photo from a safe distance is enough. Even a dead snake can bite."
+],
+"coral": [
+"Treat every coral snake bite as an emergency even if it barely hurts: symptoms can start hours later and stop breathing.",
+"Call 911. Keep the person still, bite at heart level, remove rings and tight items, cover with a clean dressing.",
+"Do NOT cut, suck, use a tourniquet or ice."
+],
+"widow": [
+"Wash the bite with soap and water.",
+"Put a cool, wet cloth or wrapped ice on it, 10 minutes on and 10 off; raise it if on an arm or leg.",
+"Get medical care: black widow venom can cause strong muscle cramps, belly pain, sweating and high blood pressure.",
+"Call 911 for trouble breathing, severe pain or cramps, or if the person is a child, older or has heart problems."
+],
+"recluse": [
+"Wash the bite with soap and water; cool compress, 10 minutes on and 10 off; raise the limb.",
+"Get medical care, especially if a blister or spreading sore forms over the next days, or fever and rash appear.",
+"Save the spider in a sealed container if you can do it safely, for identification."
+],
+"scorpion": [
+"Wash the sting with soap and water and put a cool compress on it.",
+"Get medical care. Call 911 for trouble breathing or swallowing, drooling, wild eye movements, twitching or a child stung:",
+"the bark scorpion can be dangerous for children and older adults."
+],
+"sting": [
+"Scrape a bee's stinger out sideways with a card or fingernail; don't squeeze it.",
+"Wash with soap and water; ice to reduce swelling.",
+"ALLERGIC REACTION (anaphylaxis) is the killer: hives, swelling of face, lips or throat, trouble breathing, dizziness.",
+"If it happens: call 911, use the person's epinephrine auto-injector (EpiPen) if they have one, keep them lying down (sitting up if breathing is hard).",
+"Many stings (a swarm) are an emergency even without allergy: call 911."
+],
+"fireant": [
+"Move away from the mound and brush ants off (they hold on and sting repeatedly).",
+"Wash, cool compress; don't break the pus blisters that form.",
+"Watch for allergic reaction (hives, swelling, trouble breathing): call 911 and use an epinephrine auto-injector if the person has one."
+],
+"tick": [
+"Remove it right away with fine-tipped tweezers: grip close to the skin and pull straight up with steady pressure.",
+"Clean the bite and your hands with soap and water or rubbing alcohol. Don't use heat, nail polish or petroleum jelly.",
+"Write down the date. See a doctor if a rash (especially a bull's-eye), fever, aches or fatigue start in the next weeks:",
+"ticks spread Lyme disease, Rocky Mountain spotted fever, ehrlichiosis and other illnesses. Some (lone star) can cause a red-meat allergy."
+],
+"mosquito": [
+"Use EPA-registered repellent (DEET, picaridin, IR3535, oil of lemon eucalyptus) and long sleeves at dawn and dusk.",
+"Wash bites; don't scratch them open.",
+"See a doctor for fever, bad headache, stiff neck, rash or confusion: mosquitoes spread West Nile and other viruses."
+],
+"caterpillar": [
+"Lift the spines off with tape (sticky side), then wash with soap and water.",
+"Ice for pain; watch for allergic reaction and call 911 if it happens.",
+"Get medical care for severe pain, nausea or spreading swelling."
+],
+"kissing": [
+"Wash the bite with soap and water; don't crush the bug on your skin.",
+"Tell a doctor about the bite: these bugs can spread Chagas disease."
+],
+"contact": [
+"Wash the skin with soap and cool water (or rubbing alcohol) as soon as possible: within minutes helps most.",
+"Wash clothes, gloves and tools; the oil stays on them.",
+"Calamine or hydrocortisone cream and cool compresses for itching.",
+"Get medical care if the rash is on the face, eyes or genitals, covers a large area, or blisters badly.",
+"EMERGENCY: smoke from burning these plants can cause lung injury: call 911 for any trouble breathing."
+],
+"photo": [
+"Wash the sap off with soap and cool water right away and keep the skin out of sunlight for at least 48 hours (sunlight causes the burns).",
+"Sap in the eyes: rinse with water and get medical care.",
+"Get medical care for blisters or burns."
+],
+"ingest": [
+"If anyone eats it: call Poison Control 1-800-222-1222 at once (or 911 for seizures, trouble breathing or passing out).",
+"Don't make the person vomit unless Poison Control tells you to."
+],
+"nettle": [
+"Don't rub. Wash with soap and cool water; lift remaining hairs off with tape.",
+"Cool compress, calamine or hydrocortisone for the sting.",
+"Get medical care for swelling of the face or trouble breathing (rare allergy): call 911."
+],
+"spines": [
+"Pull spines out with tweezers along the line they went in; tape or a comb lifts small ones (for cholla, lift the segment off with a comb).",
+"Wash with soap and water and cover. Get medical care for deep punctures, spines near the eye or joint, or redness, heat or pus (infection).",
+"Make sure tetanus shots are up to date (every 10 years; 5 for a dirty wound)."
+],
+"pollen": [
+"Move indoors or into a vehicle with filtered air during an attack; use the person's rescue inhaler if they have one.",
+"Call 911 for trouble breathing that doesn't ease with the inhaler, blue lips, or can't speak in full sentences.",
+"Check the daily pollen forecast; a fitted N95 helps for crews who must work in heavy pollen."
+],
+"lizard": [
+"Call 911. Gila monsters can hold on: get it off quickly (pry the jaw open or put it under water briefly).",
+"Keep the person still, remove rings, cover the bite with a clean dressing. Do NOT cut, suck or use a tourniquet."
+],
+"attack": [
+"Get away to a safe place first. Call 911.",
+"Stop bleeding with firm, direct pressure; use a tourniquet only for life-threatening limb bleeding.",
+"Keep the person warm and lying down; treat for shock.",
+"Every animal bite needs medical care: infection and rabies risk."
+],
+"rabies": [
+"Wash any bite or scratch for 15 minutes with soap and running water.",
+"Get medical care the SAME DAY for a rabies check: rabies shots work only if started before symptoms.",
+"A bat found where someone was asleep counts as an exposure even with no visible bite. Don't handle bats or sick-acting animals; call animal control."
+],
+"jelly": [
+"Get out of the water. Rinse with seawater (not fresh water) and lift off tentacles with gloves or tweezers.",
+"Soak in hot water (as hot as can be tolerated, not scalding) for 20-45 minutes for pain.",
+"Call 911 for trouble breathing, chest pain or a large sting area."
+],
+"spine": [
+"Soak the wound in hot water (as hot as can be tolerated) for 30-90 minutes: heat breaks down the venom.",
+"Get medical care: spines can break off inside and the wound can get infected. Call 911 for chest pain, trouble breathing or fainting."
+],
+"gator": [
+"Fight back: hit the eyes and snout; get away. Call 911.",
+"Firm pressure on bleeding; every bite needs medical care (serious infection risk)."
+],
+"elapid": [
+"Life-threatening: call emergency services now. Drooping eyelids, slurred speech, trouble swallowing or breathing can start hours later.",
+"Keep the person completely still and lying down; splint the bitten limb.",
+"For bites by Australian snakes and other neurotoxic snakes (kraits, mambas, taipans, sea snakes), local guidelines use a pressure immobilisation bandage: wrap firmly over the bite and then up the whole limb, and splint it.",
+"Do NOT cut, suck, use a tight tourniquet or ice. Be ready to give CPR.",
+"Spitting cobra venom in the eyes: rinse with lots of water right away and get medical care."
+],
+"funnel": [
+"Life-threatening (funnel-web spider): call emergency services now.",
+"Apply a pressure immobilisation bandage over the bite and up the whole limb, splint it, and keep the person still. Be ready to give CPR."
+],
+"spider": [
+"Wash the bite, cool compress, keep the limb still and raised.",
+"Get medical care quickly: this spider's venom can cause severe pain, sweating, fast heartbeat and breathing trouble; call emergency services for any of those or for a child."
+],
+"paralytic": [
+"Life-threatening: venom paralyses breathing within minutes (blue-ringed octopus, cone snail). Call emergency services.",
+"Pressure immobilisation bandage over the sting and up the limb; keep the person still.",
+"If breathing stops, give rescue breaths / CPR and keep going until help takes over: people survive with breathing support."
+],
+"boxjelly": [
+"Get the person out of the water; call emergency services for box jellyfish or Irukandji stings (tropical seas).",
+"Douse the sting with plenty of vinegar for at least 30 seconds before removing tentacles; don't rub or use fresh water.",
+"If breathing stops, start CPR."
+],
+"centipede": [
+"Wash the bite and use a cold pack or warm water for pain.",
+"Get medical care for spreading swelling, infection signs or any allergic reaction (hives, face swelling, trouble breathing)."
+],
+"toxskin": [
+"Don't touch it with bare hands. If touched: wash skin with soap and water and keep hands away from eyes and mouth.",
+"Toxin in the eyes or mouth: rinse with lots of water. Get medical care for numbness, vomiting, irregular heartbeat or seizures."
+],
+"blister": [
+"Don't crush it on your skin: brush or blow it off. Wash with soap and water; cool compresses.",
+"Get medical care for large blisters or if it gets in the eyes."
+],
+"vector": [
+"Use repellent and cover up; sleep under a net where these insects carry disease.",
+"See a doctor for fever, chills, headache, sores or swollen glands in the weeks after bites, and say where you travelled or worked."
+]
+},
+"species": [
+{
+"n": "Rattlesnakes",
+"s": "Crotalus",
+"k": 2444354,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Pit vipers; most U.S. venomous snakebites. Watch where you step and reach: rock piles, brush, debris, under materials.",
+"up": [
+5024
+]
+},
+{
+"n": "Pygmy and massasauga rattlesnakes",
+"s": "Sistrurus",
+"k": 2444221,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Small rattlesnakes of wet grassland and woods; quiet rattle.",
+"up": [
+5024
+]
+},
+{
+"n": "Copperheads and cottonmouths",
+"s": "Agkistrodon",
+"k": 2444622,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Pit vipers. Copperheads blend into leaf litter; cottonmouths near water and stand their ground.",
+"up": [
+5024
+]
+},
+{
+"n": "Eastern coral snake",
+"s": "Micrurus fulvius",
+"k": 9173089,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "coral",
+"lvl": 3,
+"note": "Small, red-yellow-black bands. Neurotoxic venom; bites may barely hurt at first.",
+"up": [
+8941741,
+9455
+]
+},
+{
+"n": "Texas coral snake",
+"s": "Micrurus tener",
+"k": 5226950,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "coral",
+"lvl": 3,
+"note": "Texas and Louisiana coral snake; same danger as the eastern.",
+"up": [
+8941741,
+9455
+]
+},
+{
+"n": "Sonoran coral snake",
+"s": "Micruroides euryxanthus",
+"k": 2470302,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "coral",
+"lvl": 3,
+"note": "Desert Southwest coral snake.",
+"up": [
+2470301,
+9455
+]
+},
+{
+"n": "Gila monster",
+"s": "Heloderma suspectum",
+"k": 2460817,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "lizard",
+"lvl": 2,
+"note": "Venomous lizard of the Southwest; bites and holds on. Leave it alone.",
+"up": [
+2460816,
+6934
+]
+},
+{
+"n": "American alligator",
+"s": "Alligator mississippiensis",
+"k": 2441370,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "gator",
+"lvl": 3,
+"note": "Lakes, rivers, ponds, ditches, retention ponds in the Southeast. Keep 30+ feet away; never feed.",
+"up": [
+2441367,
+3238603
+]
+},
+{
+"n": "American crocodile",
+"s": "Crocodylus acutus",
+"k": 2441329,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "gator",
+"lvl": 3,
+"note": "South Florida coasts and canals.",
+"up": [
+2441321,
+5685
+]
+},
+{
+"n": "Black widow spiders",
+"s": "Latrodectus",
+"k": 2157920,
+"r": "GENUS",
+"g": "Spider",
+"fa": "widow",
+"lvl": 2,
+"note": "Shiny black, red hourglass. Dark, undisturbed spots: wood piles, boxes, gloves and boots left outside, equipment.",
+"up": [
+9583,
+1496
+]
+},
+{
+"n": "Brown recluse spiders",
+"s": "Loxosceles",
+"k": 5170612,
+"r": "GENUS",
+"g": "Spider",
+"fa": "recluse",
+"lvl": 2,
+"note": "Brown, violin mark. Closets, storage, debris; shake out clothes, boots and gloves.",
+"up": [
+9575,
+1496
+]
+},
+{
+"n": "Bark scorpion and other scorpions",
+"s": "Centruroides",
+"k": 1143421,
+"r": "GENUS",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 2,
+"note": "Hide under rocks, wood, debris and in boots. Wear gloves; shake out gear.",
+"up": [
+5602,
+1470
+]
+},
+{
+"n": "Honey bees (incl. Africanized)",
+"s": "Apis mellifera",
+"k": 1341976,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "sting",
+"lvl": 2,
+"note": "Swarms and hives in voids, equipment and structures. Africanized bees defend in large numbers: run to shelter, don't swat.",
+"up": [
+1334757,
+4334,
+1457
+]
+},
+{
+"n": "Yellowjackets",
+"s": "Vespula",
+"k": 1311631,
+"r": "GENUS",
+"g": "Insect",
+"fa": "sting",
+"lvl": 2,
+"note": "Ground and wall nests; mowing, trenching and demolition stir them up. Aggressive in late summer.",
+"up": [
+4490,
+1457
+]
+},
+{
+"n": "Paper wasps",
+"s": "Polistes",
+"k": 1310500,
+"r": "GENUS",
+"g": "Insect",
+"fa": "sting",
+"lvl": 1,
+"note": "Umbrella nests under eaves, rails, equipment and panels.",
+"up": [
+4240,
+1457
+]
+},
+{
+"n": "Bald-faced hornet",
+"s": "Dolichovespula maculata",
+"k": 1311815,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "sting",
+"lvl": 2,
+"note": "Large paper nests in trees and shrubs; defends hard.",
+"up": [
+1311794,
+4490,
+1457
+]
+},
+{
+"n": "Red imported fire ant",
+"s": "Solenopsis invicta",
+"k": 5035230,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "fireant",
+"lvl": 2,
+"note": "Mounds in open, sunny ground and around equipment and pads; swarm and sting many times.",
+"up": [
+9107211,
+4342,
+1457
+]
+},
+{
+"n": "Blacklegged (deer) tick",
+"s": "Ixodes scapularis",
+"k": 2182727,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Lyme disease carrier. Woods, brush, tall grass. Repellent (permethrin on clothes), tuck pants, check daily.",
+"up": [
+8326529,
+9167,
+1425
+]
+},
+{
+"n": "Western blacklegged tick",
+"s": "Ixodes pacificus",
+"k": 5174242,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Lyme disease carrier on the West Coast.",
+"up": [
+8326529,
+9167,
+1425
+]
+},
+{
+"n": "Lone star tick",
+"s": "Amblyomma americanum",
+"k": 2184301,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Aggressive biter; ehrlichiosis and red-meat allergy (alpha-gal).",
+"up": [
+7967293,
+9167,
+1425
+]
+},
+{
+"n": "American dog tick",
+"s": "Dermacentor variabilis",
+"k": 2183465,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Rocky Mountain spotted fever carrier; grassy edges, roadsides.",
+"up": [
+2184370,
+9167,
+1425
+]
+},
+{
+"n": "Rocky Mountain wood tick",
+"s": "Dermacentor andersoni",
+"k": 2183370,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Rocky Mountain spotted fever and tick paralysis.",
+"up": [
+2184370,
+9167,
+1425
+]
+},
+{
+"n": "Asian tiger mosquito",
+"s": "Aedes albopictus",
+"k": 1651430,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "mosquito",
+"lvl": 1,
+"note": "Daytime biter; breeds in standing water in containers, tires, equipment.",
+"up": [
+7924646,
+3346,
+811
+]
+},
+{
+"n": "Yellow fever mosquito",
+"s": "Aedes aegypti",
+"k": 1651891,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "mosquito",
+"lvl": 2,
+"note": "Can spread dengue, Zika, chikungunya in warm areas.",
+"up": [
+7924646,
+3346,
+811
+]
+},
+{
+"n": "Puss caterpillar",
+"s": "Megalopyge opercularis",
+"k": 1751572,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "caterpillar",
+"lvl": 2,
+"note": "Furry-looking; hidden venomous spines on trees, shrubs and fences.",
+"up": [
+1751552,
+9409,
+797
+]
+},
+{
+"n": "Kissing bugs",
+"s": "Triatoma",
+"k": 2008527,
+"r": "GENUS",
+"g": "Insect",
+"fa": "kissing",
+"lvl": 1,
+"note": "Night biters; Chagas disease. Seal gaps in trailers and sleeping areas.",
+"up": [
+4324,
+809
+]
+},
+{
+"n": "Black bear",
+"s": "Ursus americanus",
+"k": 2433407,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 2,
+"note": "Secure food and trash; make noise; carry bear spray; never approach cubs.",
+"up": [
+2433406,
+9681,
+732
+]
+},
+{
+"n": "Grizzly / brown bear",
+"s": "Ursus arctos",
+"k": 2433433,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Bear spray within reach; travel in groups; never run.",
+"up": [
+2433406,
+9681,
+732
+]
+},
+{
+"n": "Mountain lion",
+"s": "Puma concolor",
+"k": 2435099,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Don't work alone at dawn and dusk; if one appears, stand tall, don't run, fight back.",
+"up": [
+2435098,
+9703,
+732
+]
+},
+{
+"n": "Moose",
+"s": "Alces alces",
+"k": 2440940,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 2,
+"note": "Kick and charge, especially cows with calves and bulls in fall. Keep well back.",
+"up": [
+7816758,
+5298,
+731
+]
+},
+{
+"n": "Bison",
+"s": "Bison bison",
+"k": 2441176,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 2,
+"note": "Fast and unpredictable; stay 25+ yards away.",
+"up": [
+2441175,
+9614,
+731
+]
+},
+{
+"n": "Feral hogs",
+"s": "Sus scrofa",
+"k": 7705930,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 2,
+"note": "Tusks; groups charge when cornered. Disease risk handling them (brucellosis).",
+"up": [
+2441213,
+5302,
+731
+]
+},
+{
+"n": "Bats (rabies)",
+"s": "Chiroptera",
+"k": 734,
+"r": "ORDER",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 2,
+"note": "Most U.S. human rabies comes from bats. Never handle; roosts in structures, bridges, attics. Several bats are also federally protected.",
+"up": []
+},
+{
+"n": "Raccoons (rabies)",
+"s": "Procyon lotor",
+"k": 5218786,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 1,
+"note": "Rabies carrier; don't corner or feed; animals active by day may be sick.",
+"up": [
+2433592,
+5311,
+732
+]
+},
+{
+"n": "Skunks (rabies)",
+"s": "Mephitis mephitis",
+"k": 5219380,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 1,
+"note": "Rabies carrier; under structures and debris.",
+"up": [
+5219379,
+9679,
+732
+]
+},
+{
+"n": "Poison ivy",
+"s": "Toxicodendron radicans",
+"k": 3190628,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "contact",
+"lvl": 1,
+"note": "Leaves of three; vines and ground cover. Gloves, long sleeves; wash tools. Never burn it.",
+"up": [
+8686559,
+2398,
+933
+]
+},
+{
+"n": "Poison oak (Pacific)",
+"s": "Toxicodendron diversilobum",
+"k": 3190621,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "contact",
+"lvl": 1,
+"note": "West Coast shrub or vine; same oil as poison ivy.",
+"up": [
+8686559,
+2398,
+933
+]
+},
+{
+"n": "Poison sumac",
+"s": "Toxicodendron vernix",
+"k": 3190626,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "contact",
+"lvl": 1,
+"note": "Wet, swampy ground in the East.",
+"up": [
+8686559,
+2398,
+933
+]
+},
+{
+"n": "Giant hogweed",
+"s": "Heracleum mantegazzianum",
+"k": 3034825,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "photo",
+"lvl": 2,
+"note": "Huge invasive weed; sap plus sunlight causes severe burns and blisters. Don't cut without full cover.",
+"up": [
+3034824,
+6720,
+1351
+]
+},
+{
+"n": "Wild parsnip",
+"s": "Pastinaca sativa",
+"k": 8262702,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "photo",
+"lvl": 1,
+"note": "Roadsides and fields; sap plus sunlight burns skin (mowing crews).",
+"up": [
+9009923,
+6720,
+1351
+]
+},
+{
+"n": "Water hemlock",
+"s": "Cicuta",
+"k": 5371861,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Wet ground; one of the most poisonous plants in North America if eaten. Wash hands after handling roots.",
+"up": [
+6720,
+1351
+]
+},
+{
+"n": "Poison hemlock",
+"s": "Conium maculatum",
+"k": 3034807,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Tall, purple-spotted stems along roadsides, ditches and fields; deadly if eaten, sap can irritate skin. Gloves when cutting.",
+"up": [
+3034806,
+6720,
+1351
+]
+},
+{
+"n": "Jimsonweed",
+"s": "Datura stramonium",
+"k": 2928751,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Weedy fields and disturbed ground; every part is poisonous if eaten.",
+"up": [
+2928734,
+7717,
+1176
+]
+},
+{
+"n": "Pokeweed",
+"s": "Phytolacca americana",
+"k": 3084015,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Purple berries and root are poisonous; sap through cuts can make you sick. Gloves when clearing.",
+"up": [
+3084013,
+2516,
+422
+]
+},
+{
+"n": "Oleander",
+"s": "Nerium oleander",
+"k": 3169756,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Common landscape shrub in warm states; all parts can stop the heart if eaten. Never burn it (toxic smoke).",
+"up": [
+3169755,
+6701,
+412
+]
+},
+{
+"n": "Castor bean",
+"s": "Ricinus communis",
+"k": 5380041,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Seeds contain ricin. Gloves; wash hands.",
+"up": [
+9188216,
+4691,
+1414
+]
+},
+{
+"n": "Foxglove",
+"s": "Digitalis purpurea",
+"k": 5414995,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Garden and roadside plant; affects the heart if eaten.",
+"up": [
+3172032,
+2420,
+408
+]
+},
+{
+"n": "Manchineel",
+"s": "Hippomane mancinella",
+"k": 3063705,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "contact",
+"lvl": 3,
+"note": "South Florida coast tree; sap blisters skin and blinds; rain dripping off it burns. Never stand under it or burn it.",
+"up": [
+3063704,
+4691,
+1414
+]
+},
+{
+"n": "Stinging nettle",
+"s": "Urtica dioica",
+"k": 7960979,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 1,
+"note": "Hairs inject irritants; damp woods, ditches and field edges.",
+"up": [
+2984391,
+6639,
+691
+]
+},
+{
+"n": "Cow parsnip",
+"s": "Heracleum maximum",
+"k": 3034826,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "photo",
+"lvl": 1,
+"note": "Native relative of giant hogweed; sap plus sunlight burns skin.",
+"up": [
+3034824,
+6720,
+1351
+]
+},
+{
+"n": "Cholla cactus",
+"s": "Cylindropuntia",
+"k": 7628502,
+"r": "GENUS",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Desert Southwest; barbed segments jump onto clothes and skin.",
+"up": [
+2519,
+422
+]
+},
+{
+"n": "Devil's club",
+"s": "Oplopanax horridus",
+"k": 3036356,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Pacific Northwest and Alaska forests; spines break off in skin and fester.",
+"up": [
+3036346,
+8800,
+1351
+]
+},
+{
+"n": "Honey locust",
+"s": "Gleditsia triacanthos",
+"k": 2959443,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Long, hard thorns on trunk and branches: deep puncture wounds when clearing or climbing.",
+"up": [
+2959442,
+5386,
+1370
+]
+},
+{
+"n": "Common ragweed",
+"s": "Ambrosia artemisiifolia",
+"k": 8002952,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "pollen",
+"lvl": 1,
+"note": "Heavy late-summer pollen: hay fever and asthma attacks for outdoor crews.",
+"up": [
+3110576,
+3065,
+414
+]
+},
+{
+"n": "Portuguese man o' war",
+"s": "Physalia physalis",
+"k": 2264734,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "jelly",
+"lvl": 2,
+"note": "Floats in warm seas and washes ashore; tentacles sting even when the animal is dead.",
+"up": [
+2264733,
+9243,
+6180736
+]
+},
+{
+"n": "Stingrays",
+"s": "Dasyatidae",
+"k": 2195,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "spine",
+"lvl": 1,
+"note": "Shallow sandy water; shuffle your feet when wading.",
+"up": [
+8214029
+]
+},
+{
+"n": "Lionfish",
+"s": "Pterois volitans",
+"k": 2334438,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "spine",
+"lvl": 1,
+"note": "Venomous spines; divers and anglers in the Atlantic, Gulf and Caribbean.",
+"up": [
+2334432,
+4508,
+590
+]
+},
+{
+"n": "Cobras",
+"s": "Naja",
+"k": 8965840,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Africa and Asia; raise a hood. Some spit venom into the eyes from metres away: wear safety glasses in cobra country.",
+"up": [
+9455
+]
+},
+{
+"n": "King cobra",
+"s": "Ophiophagus hannah",
+"k": 2469850,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "South and Southeast Asian forests; the longest venomous snake.",
+"up": [
+2469849,
+9455
+]
+},
+{
+"n": "Mambas",
+"s": "Dendroaspis",
+"k": 2469869,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Sub-Saharan Africa; fast, neurotoxic. Black mamba bites are deadly without antivenom.",
+"up": [
+9455
+]
+},
+{
+"n": "Kraits",
+"s": "Bungarus",
+"k": 7236973,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "South and Southeast Asia; bite at night, often painless, into sleeping people. Sleep off the floor, under a net.",
+"up": [
+9455
+]
+},
+{
+"n": "Taipans",
+"s": "Oxyuranus",
+"k": 2449957,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Australia and New Guinea; among the most venomous snakes.",
+"up": [
+9455
+]
+},
+{
+"n": "Brown snakes (Australia)",
+"s": "Pseudonaja",
+"k": 2450185,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Most snakebite deaths in Australia; farms, sheds and building sites.",
+"up": [
+9455
+]
+},
+{
+"n": "Tiger snakes",
+"s": "Notechis",
+"k": 2449661,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Southern Australia and Tasmania; wetlands and creeks.",
+"up": [
+9455
+]
+},
+{
+"n": "Death adders",
+"s": "Acanthophis",
+"k": 2449623,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Australia and New Guinea; lie still in leaf litter and don't move away.",
+"up": [
+9455
+]
+},
+{
+"n": "Sea snakes",
+"s": "Hydrophis",
+"k": 9206453,
+"r": "GENUS",
+"g": "Marine",
+"fa": "elapid",
+"lvl": 2,
+"note": "Indian and Pacific Ocean coasts; fishermen bitten when sorting nets.",
+"up": [
+9455
+]
+},
+{
+"n": "Russell's viper",
+"s": "Daboia russelii",
+"k": 8602156,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "South Asia's deadliest snake for farm workers; fields and rice paddies.",
+"up": [
+2444304,
+5024
+]
+},
+{
+"n": "Saw-scaled vipers",
+"s": "Echis",
+"k": 2444094,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Africa, Middle East and South Asia; small but cause many deaths (bleeding).",
+"up": [
+5024
+]
+},
+{
+"n": "Puff adders and Gaboon vipers",
+"s": "Bitis",
+"k": 2444943,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Africa; sit still on paths and strike when stepped on.",
+"up": [
+5024
+]
+},
+{
+"n": "Common European adder",
+"s": "Vipera berus",
+"k": 5960862,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 2,
+"note": "Europe and northern Asia; heaths and woodland edges.",
+"up": [
+2469892,
+5024
+]
+},
+{
+"n": "Lanceheads (fer-de-lance)",
+"s": "Bothrops",
+"k": 9064312,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Central and South America; most snakebites in the region, plantations and clearings.",
+"up": [
+5024
+]
+},
+{
+"n": "Bushmaster (South American)",
+"s": "Lachesis muta",
+"k": 8486323,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Central and South American rainforest.",
+"up": [
+2444916,
+5024
+]
+},
+{
+"n": "Asian pit vipers",
+"s": "Trimeresurus",
+"k": 9106694,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 2,
+"note": "Green tree vipers of South and Southeast Asia; bites to hands and face in plantations.",
+"up": [
+5024
+]
+},
+{
+"n": "Malayan pit viper",
+"s": "Calloselasma rhodostoma",
+"k": 2443815,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Southeast Asian rubber and palm plantations.",
+"up": [
+2443814,
+5024
+]
+},
+{
+"n": "Neotropical rattlesnake",
+"s": "Crotalus durissus",
+"k": 2444433,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Central and South America; neurotoxic.",
+"up": [
+2444354,
+5024
+]
+},
+{
+"n": "Sydney funnel-web spider",
+"s": "Atrax robustus",
+"k": 2145055,
+"r": "SPECIES",
+"g": "Spider",
+"fa": "funnel",
+"lvl": 3,
+"note": "Sydney region of Australia; can kill without first aid and antivenom.",
+"up": [
+2145054,
+6924098,
+1496
+]
+},
+{
+"n": "Australian funnel-web spiders",
+"s": "Hadronyche",
+"k": 2145025,
+"r": "GENUS",
+"g": "Spider",
+"fa": "funnel",
+"lvl": 3,
+"note": "Eastern Australia; shelter in burrows, logs and garden beds.",
+"up": [
+6924098,
+1496
+]
+},
+{
+"n": "Brazilian wandering spiders",
+"s": "Phoneutria",
+"k": 2152817,
+"r": "GENUS",
+"g": "Spider",
+"fa": "spider",
+"lvl": 3,
+"note": "South and Central America; hide in banana bunches, boots and building materials.",
+"up": [
+7363,
+1496
+]
+},
+{
+"n": "Six-eyed sand spiders",
+"s": "Sicarius",
+"k": 2155625,
+"r": "GENUS",
+"g": "Spider",
+"fa": "recluse",
+"lvl": 2,
+"note": "Deserts of southern Africa and South America.",
+"up": [
+9575,
+1496
+]
+},
+{
+"n": "Fat-tailed scorpions",
+"s": "Androctonus",
+"k": 4656247,
+"r": "GENUS",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 3,
+"note": "North Africa and the Middle East; among the deadliest scorpions.",
+"up": [
+5848,
+872
+]
+},
+{
+"n": "Deathstalker scorpion",
+"s": "Leiurus quinquestriatus",
+"k": 6893601,
+"r": "SPECIES",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 3,
+"note": "North Africa and the Middle East; desert work and camps.",
+"up": [
+3253202,
+5848,
+872
+]
+},
+{
+"n": "Brazilian yellow scorpion and relatives",
+"s": "Tityus",
+"k": 2123713,
+"r": "GENUS",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 3,
+"note": "South America and the Caribbean; common in cities and drains.",
+"up": [
+5848,
+872
+]
+},
+{
+"n": "Indian red scorpion and relatives",
+"s": "Hottentotta",
+"k": 4656159,
+"r": "GENUS",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 3,
+"note": "India, Middle East and Africa; deadly for children.",
+"up": [
+5848,
+872
+]
+},
+{
+"n": "Thick-tailed scorpions",
+"s": "Parabuthus",
+"k": 4656188,
+"r": "GENUS",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 3,
+"note": "Southern Africa; some spray venom.",
+"up": [
+5848,
+872
+]
+},
+{
+"n": "Giant centipedes",
+"s": "Scolopendra subspinipes",
+"k": 5179562,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "centipede",
+"lvl": 1,
+"note": "Warm regions worldwide; very painful bites. Shake out boots and gloves.",
+"up": [
+2231802,
+4084,
+1252
+]
+},
+{
+"n": "Hornets (incl. northern giant hornet)",
+"s": "Vespa",
+"k": 1311334,
+"r": "GENUS",
+"g": "Insect",
+"fa": "sting",
+"lvl": 3,
+"note": "Europe and Asia (spreading); large nests, many stings can kill even without allergy.",
+"up": [
+4490,
+1457
+]
+},
+{
+"n": "Bullet ant",
+"s": "Paraponera clavata",
+"k": 1320410,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "sting",
+"lvl": 1,
+"note": "Central and South American rainforest; extremely painful sting.",
+"up": [
+1320409,
+4342,
+1457
+]
+},
+{
+"n": "Jack jumper ant",
+"s": "Myrmecia pilosula",
+"k": 5035470,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "fireant",
+"lvl": 2,
+"note": "Australia; stings cause many allergic reactions.",
+"up": [
+1317709,
+4342,
+1457
+]
+},
+{
+"n": "Malaria mosquitoes",
+"s": "Anopheles",
+"k": 1650098,
+"r": "GENUS",
+"g": "Insect",
+"fa": "vector",
+"lvl": 3,
+"note": "Worldwide in the tropics; malaria. Bite from dusk to dawn: repellent, long sleeves, nets, preventive medicine.",
+"up": [
+3346,
+811
+]
+},
+{
+"n": "Tsetse fly",
+"s": "Glossina morsitans",
+"k": 5056025,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "vector",
+"lvl": 2,
+"note": "Sub-Saharan Africa; sleeping sickness. Avoid blue and black clothing, which attracts them.",
+"up": [
+1456841,
+5550,
+811
+]
+},
+{
+"n": "Sand flies",
+"s": "Phlebotomus",
+"k": 1640274,
+"r": "GENUS",
+"g": "Insect",
+"fa": "vector",
+"lvl": 2,
+"note": "Mediterranean, Middle East, Asia, Africa; leishmaniasis (skin sores).",
+"up": [
+9164,
+811
+]
+},
+{
+"n": "Black flies",
+"s": "Simulium",
+"k": 5734043,
+"r": "GENUS",
+"g": "Insect",
+"fa": "vector",
+"lvl": 1,
+"note": "Near fast rivers worldwide; river blindness in Africa and Latin America.",
+"up": [
+3522,
+811
+]
+},
+{
+"n": "Giant silkworm moth caterpillars",
+"s": "Lonomia",
+"k": 1867966,
+"r": "GENUS",
+"g": "Insect",
+"fa": "caterpillar",
+"lvl": 3,
+"note": "South America; touching the spines can cause dangerous bleeding: get medical care at once.",
+"up": [
+8864,
+797
+]
+},
+{
+"n": "Rove beetles (Paederus)",
+"s": "Paederus",
+"k": 3262381,
+"r": "GENUS",
+"g": "Insect",
+"fa": "blister",
+"lvl": 1,
+"note": "Tropics worldwide; crushing one on skin causes burning blisters.",
+"up": [
+7854,
+1470
+]
+},
+{
+"n": "Blister beetles",
+"s": "Meloidae",
+"k": 4742,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "blister",
+"lvl": 1,
+"note": "Worldwide in fields and flowers; body fluid blisters skin.",
+"up": [
+1470
+]
+},
+{
+"n": "Castor bean tick",
+"s": "Ixodes ricinus",
+"k": 2182588,
+"r": "SPECIES",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Europe; Lyme disease and tick-borne encephalitis.",
+"up": [
+8326529,
+9167,
+1425
+]
+},
+{
+"n": "Hyalomma ticks",
+"s": "Hyalomma",
+"k": 2183512,
+"r": "GENUS",
+"g": "Insect",
+"fa": "tick",
+"lvl": 3,
+"note": "Africa, Middle East, Asia, southern Europe; Crimean-Congo haemorrhagic fever. Livestock and abattoir workers.",
+"up": [
+9167,
+1425
+]
+},
+{
+"n": "Box jellyfish",
+"s": "Chironex fleckeri",
+"k": 2264689,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "boxjelly",
+"lvl": 3,
+"note": "Tropical Australian and Indo-Pacific waters; can kill in minutes.",
+"up": [
+2264688,
+3952,
+1015
+]
+},
+{
+"n": "Irukandji jellyfish",
+"s": "Carukia barnesi",
+"k": 2264716,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "boxjelly",
+"lvl": 3,
+"note": "Tropical Australia; tiny, sting barely felt, severe illness follows.",
+"up": [
+2264714,
+5842337,
+9288429
+]
+},
+{
+"n": "Stonefish",
+"s": "Synanceia",
+"k": 5201173,
+"r": "GENUS",
+"g": "Marine",
+"fa": "spine",
+"lvl": 3,
+"note": "Indo-Pacific reefs and shallows; look like rocks. Wear thick-soled shoes.",
+"up": [
+4510,
+590
+]
+},
+{
+"n": "Weever fish",
+"s": "Trachinidae",
+"k": 5074,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "spine",
+"lvl": 1,
+"note": "European sandy beaches; buried in sand, step on the spines.",
+"up": [
+587
+]
+},
+{
+"n": "Blue-ringed octopuses",
+"s": "Hapalochlaena",
+"k": 2289323,
+"r": "GENUS",
+"g": "Marine",
+"fa": "paralytic",
+"lvl": 3,
+"note": "Pacific and Indian Ocean rock pools; never pick one up.",
+"up": [
+6835,
+459
+]
+},
+{
+"n": "Geographic cone snail",
+"s": "Conus geographus",
+"k": 5728277,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "paralytic",
+"lvl": 3,
+"note": "Indo-Pacific reefs; harpoon sting can paralyse. Never handle cone shells.",
+"up": [
+9819702,
+6779,
+982
+]
+},
+{
+"n": "Crown-of-thorns starfish",
+"s": "Acanthaster planci",
+"k": 2271208,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "spine",
+"lvl": 1,
+"note": "Indo-Pacific reefs; venomous spines.",
+"up": [
+2271207,
+9477,
+810
+]
+},
+{
+"n": "Great white shark",
+"s": "Carcharodon carcharias",
+"k": 2420694,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "attack",
+"lvl": 3,
+"note": "Cool coastal waters worldwide.",
+"up": [
+2420693,
+5888,
+885
+]
+},
+{
+"n": "Bull shark",
+"s": "Carcharhinus leucas",
+"k": 2418036,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "attack",
+"lvl": 3,
+"note": "Warm coasts, estuaries and rivers worldwide.",
+"up": [
+2417963,
+2211,
+887
+]
+},
+{
+"n": "Tiger shark",
+"s": "Galeocerdo cuvier",
+"k": 2418234,
+"r": "SPECIES",
+"g": "Marine",
+"fa": "attack",
+"lvl": 3,
+"note": "Tropical and warm seas.",
+"up": [
+7563837,
+2211,
+887
+]
+},
+{
+"n": "Nile crocodile",
+"s": "Crocodylus niloticus",
+"k": 2441341,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "gator",
+"lvl": 3,
+"note": "Africa's rivers and lakes; never work or wash at the water's edge.",
+"up": [
+2441321,
+5685
+]
+},
+{
+"n": "Saltwater crocodile",
+"s": "Crocodylus porosus",
+"k": 2441333,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "gator",
+"lvl": 3,
+"note": "Northern Australia, Southeast Asia and India; rivers, estuaries and coasts.",
+"up": [
+2441321,
+5685
+]
+},
+{
+"n": "Mexican beaded lizard",
+"s": "Heloderma horridum",
+"k": 2460820,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "lizard",
+"lvl": 2,
+"note": "Mexico and Central America; venomous bite that holds on.",
+"up": [
+2460816,
+6934
+]
+},
+{
+"n": "Komodo dragon",
+"s": "Varanus komodoensis",
+"k": 2470854,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "attack",
+"lvl": 2,
+"note": "Indonesian islands; serious bites.",
+"up": [
+2470872,
+5023
+]
+},
+{
+"n": "Hippopotamus",
+"s": "Hippopotamus amphibius",
+"k": 2441247,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Africa; among the most dangerous large animals near water. Never get between a hippo and water.",
+"up": [
+2441245,
+5300,
+731
+]
+},
+{
+"n": "African elephants",
+"s": "Loxodonta",
+"k": 2435348,
+"r": "GENUS",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Africa; charge when surprised or with calves.",
+"up": [
+9427,
+799
+]
+},
+{
+"n": "Asian elephant",
+"s": "Elephas maximus",
+"k": 5219461,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "South and Southeast Asia; crop and plantation conflicts.",
+"up": [
+2435351,
+9427,
+799
+]
+},
+{
+"n": "Lion",
+"s": "Panthera leo",
+"k": 5219404,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Africa and India's Gir forest.",
+"up": [
+2435194,
+9703,
+732
+]
+},
+{
+"n": "Tiger",
+"s": "Panthera tigris",
+"k": 5219416,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "South and Southeast Asia, Russian Far East.",
+"up": [
+2435194,
+9703,
+732
+]
+},
+{
+"n": "Leopard",
+"s": "Panthera pardus",
+"k": 5219436,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Africa and Asia, including near towns.",
+"up": [
+2435194,
+9703,
+732
+]
+},
+{
+"n": "Polar bear",
+"s": "Ursus maritimus",
+"k": 2433451,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Arctic coasts; Arctic crews carry deterrents and post bear watches.",
+"up": [
+2433406,
+9681,
+732
+]
+},
+{
+"n": "African buffalo",
+"s": "Syncerus caffer",
+"k": 2441034,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Africa; unpredictable, charges.",
+"up": [
+2441033,
+9614,
+731
+]
+},
+{
+"n": "Gray wolf",
+"s": "Canis lupus",
+"k": 5219173,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 2,
+"note": "Northern Hemisphere; rare attacks, rabies risk.",
+"up": [
+5219142,
+9701,
+732
+]
+},
+{
+"n": "Spotted hyena",
+"s": "Crocuta crocuta",
+"k": 5218781,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 2,
+"note": "Sub-Saharan Africa; secure food and camps.",
+"up": [
+2433504,
+5306,
+732
+]
+},
+{
+"n": "Macaque monkeys",
+"s": "Macaca",
+"k": 2436602,
+"r": "GENUS",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 2,
+"note": "Asia and North Africa; bites and scratches carry rabies and herpes B. Don't feed or carry food openly.",
+"up": [
+9622,
+798
+]
+},
+{
+"n": "Red fox (rabies)",
+"s": "Vulpes vulpes",
+"k": 5219243,
+"r": "SPECIES",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 1,
+"note": "Northern Hemisphere; rabies carrier in parts of Europe and Asia.",
+"up": [
+5219234,
+9701,
+732
+]
+},
+{
+"n": "Southern cassowary",
+"s": "Casuarius casuarius",
+"k": 5231783,
+"r": "SPECIES",
+"g": "Bird",
+"fa": "attack",
+"lvl": 2,
+"note": "Northern Australia and New Guinea; kicks with dagger claws. Never feed or approach.",
+"up": [
+5429309,
+9286,
+8602104
+]
+},
+{
+"n": "Golden poison frog and relatives",
+"s": "Phyllobates",
+"k": 2424031,
+"r": "GENUS",
+"g": "Amphibian",
+"fa": "toxskin",
+"lvl": 2,
+"note": "Colombia and Central America; skin toxin. Never handle.",
+"up": [
+6732,
+952
+]
+},
+{
+"n": "Cane toad",
+"s": "Rhinella marina",
+"k": 5216933,
+"r": "SPECIES",
+"g": "Amphibian",
+"fa": "toxskin",
+"lvl": 1,
+"note": "Australia, Pacific, Americas; poison glands behind the head.",
+"up": [
+2422625,
+6727,
+952
+]
+},
+{
+"n": "Monkshood / wolfsbane",
+"s": "Aconitum",
+"k": 3033663,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Europe, Asia, North America; one of the most poisonous plants. Toxin can pass through skin: gloves when handling.",
+"up": [
+2410,
+399
+]
+},
+{
+"n": "Deadly nightshade",
+"s": "Atropa belladonna",
+"k": 3802655,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Europe, Asia, naturalised elsewhere; shiny black berries are deadly.",
+"up": [
+2928892,
+7717,
+1176
+]
+},
+{
+"n": "Yews",
+"s": "Taxus",
+"k": 2684902,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Worldwide in landscaping; seeds and leaves stop the heart. Don't burn clippings in confined spaces.",
+"up": [
+4863,
+640
+]
+},
+{
+"n": "Rosary pea",
+"s": "Abrus precatorius",
+"k": 5348711,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Tropics worldwide; red-and-black seeds contain abrin.",
+"up": [
+2943776,
+5386,
+1370
+]
+},
+{
+"n": "Strychnine tree",
+"s": "Strychnos nux-vomica",
+"k": 5414399,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "South and Southeast Asia; seeds contain strychnine.",
+"up": [
+3169589,
+2502,
+412
+]
+},
+{
+"n": "Lily of the valley",
+"s": "Convallaria majalis",
+"k": 7459480,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Europe, Asia, North America; heart poison.",
+"up": [
+2752066,
+7683,
+1169
+]
+},
+{
+"n": "Angel's trumpets",
+"s": "Brugmansia",
+"k": 2928883,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "South America, planted worldwide; every part is poisonous.",
+"up": [
+7717,
+1176
+]
+},
+{
+"n": "White snakeroot",
+"s": "Ageratina altissima",
+"k": 5400552,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Eastern North America; poisons livestock and their milk.",
+"up": [
+5400194,
+3065,
+414
+]
+},
+{
+"n": "Larkspurs",
+"s": "Delphinium",
+"k": 3033687,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Northern Hemisphere; poisonous, especially young plants and seeds.",
+"up": [
+2410,
+399
+]
+},
+{
+"n": "Laburnum (golden chain)",
+"s": "Laburnum anagyroides",
+"k": 5356345,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Europe, planted widely; seeds poisonous.",
+"up": [
+3234737,
+5386,
+1370
+]
+},
+{
+"n": "Hemlock water dropwort",
+"s": "Oenanthe crocata",
+"k": 6027319,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Western Europe wetlands and ditches; roots are deadly.",
+"up": [
+3034893,
+6720,
+1351
+]
+},
+{
+"n": "Suicide tree",
+"s": "Cerbera odollam",
+"k": 7155753,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "India and Southeast Asia coasts; seed kernel stops the heart.",
+"up": [
+3169757,
+6701,
+412
+]
+},
+{
+"n": "Yellow oleander",
+"s": "Cascabela thevetia",
+"k": 3169652,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Tropics worldwide; heart poison.",
+"up": [
+7950372,
+6701,
+412
+]
+},
+{
+"n": "Autumn crocus",
+"s": "Colchicum autumnale",
+"k": 2739622,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Europe; colchicine poisoning.",
+"up": [
+2739608,
+7697,
+1172
+]
+},
+{
+"n": "False hellebores",
+"s": "Veratrum",
+"k": 2742049,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Northern Hemisphere meadows; mistaken for wild leeks.",
+"up": [
+7700,
+1172
+]
+},
+{
+"n": "Mountain laurel",
+"s": "Kalmia latifolia",
+"k": 2883005,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Eastern North America; leaves poisonous.",
+"up": [
+2882989,
+2505,
+1353
+]
+},
+{
+"n": "Rhododendrons and azaleas",
+"s": "Rhododendron",
+"k": 2883026,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Worldwide; leaves and nectar poisonous.",
+"up": [
+2505,
+1353
+]
+},
+{
+"n": "Physic nut",
+"s": "Jatropha curcas",
+"k": 3072953,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Tropics worldwide; seeds poisonous.",
+"up": [
+3072692,
+4691,
+1414
+]
+},
+{
+"n": "Chinaberry",
+"s": "Melia azedarach",
+"k": 5914287,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Asia, planted and invasive worldwide; berries poisonous.",
+"up": [
+3190496,
+2397,
+933
+]
+},
+{
+"n": "Lantana",
+"s": "Lantana camara",
+"k": 2925303,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Invasive in the tropics and subtropics; berries and leaves poisonous.",
+"up": [
+2925302,
+6689,
+408
+]
+},
+{
+"n": "Tree tobacco",
+"s": "Nicotiana glauca",
+"k": 2928783,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Native to South America, weedy worldwide; mistaken for edible greens.",
+"up": [
+2928756,
+7717,
+1176
+]
+},
+{
+"n": "Henbane",
+"s": "Hyoscyamus niger",
+"k": 2928978,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Europe and Asia; every part poisonous.",
+"up": [
+2928976,
+7717,
+1176
+]
+},
+{
+"n": "Ragwort",
+"s": "Jacobaea vulgaris",
+"k": 5388602,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Europe, invasive elsewhere; liver poison for livestock; gloves when pulling.",
+"up": [
+7678064,
+3065,
+414
+]
+},
+{
+"n": "Cuckoo pint (lords-and-ladies)",
+"s": "Arum maculatum",
+"k": 5330580,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Europe; red berries and sap burn the mouth and skin.",
+"up": [
+2869757,
+6979,
+551
+]
+},
+{
+"n": "Dumb cane",
+"s": "Dieffenbachia",
+"k": 2869330,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Tropical; sap crystals swell the mouth and throat.",
+"up": [
+6979,
+551
+]
+},
+{
+"n": "Flame lily",
+"s": "Gloriosa superba",
+"k": 2740024,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Africa and Asia; tubers deadly (colchicine).",
+"up": [
+2740022,
+7697,
+1172
+]
+},
+{
+"n": "Gympie-gympie (stinging tree)",
+"s": "Dendrocnide moroides",
+"k": 4098695,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 3,
+"note": "Australian and Indonesian rainforest; sting causes severe pain for weeks. Remove hairs with wax strips or tape, don't rub.",
+"up": [
+6414479,
+6639,
+691
+]
+},
+{
+"n": "Tree nettle (ongaonga)",
+"s": "Urtica ferox",
+"k": 5670293,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 2,
+"note": "New Zealand; strong stings, rare deaths.",
+"up": [
+2984391,
+6639,
+691
+]
+},
+{
+"n": "Velvet bean (cowitch)",
+"s": "Mucuna pruriens",
+"k": 2951499,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 1,
+"note": "Tropics; pod hairs cause intense itching.",
+"up": [
+2951351,
+5386,
+1370
+]
+},
+{
+"n": "Sosnowsky's hogweed",
+"s": "Heracleum sosnowskyi",
+"k": 3642949,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "photo",
+"lvl": 2,
+"note": "Eastern Europe and Russia, invasive; sap plus sunlight burns.",
+"up": [
+3034824,
+6720,
+1351
+]
+},
+{
+"n": "Common rue",
+"s": "Ruta graveolens",
+"k": 3190382,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "photo",
+"lvl": 1,
+"note": "Europe, gardens worldwide; sap plus sunlight blisters skin.",
+"up": [
+3190380,
+2396,
+933
+]
+},
+{
+"n": "Pencil cactus (firestick)",
+"s": "Euphorbia tirucalli",
+"k": 3069353,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "contact",
+"lvl": 2,
+"note": "Africa, planted worldwide; milky sap burns skin and can blind: eye protection when cutting.",
+"up": [
+11397237,
+4691,
+1414
+]
+},
+{
+"n": "Lacquer tree",
+"s": "Toxicodendron vernicifluum",
+"k": 3190612,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "contact",
+"lvl": 2,
+"note": "East Asia; same rash oil as poison ivy.",
+"up": [
+8686559,
+2398,
+933
+]
+},
+{
+"n": "Buttercups",
+"s": "Ranunculus",
+"k": 3033294,
+"r": "GENUS",
+"g": "Plant",
+"fa": "contact",
+"lvl": 1,
+"note": "Worldwide; sap blisters skin, poisonous if eaten.",
+"up": [
+2410,
+399
+]
+},
+{
+"n": "Prickly pears",
+"s": "Opuntia",
+"k": 3084187,
+"r": "GENUS",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Americas, invasive worldwide; tiny glochid hairs lodge in skin.",
+"up": [
+2519,
+422
+]
+},
+{
+"n": "Agaves",
+"s": "Agave",
+"k": 2766430,
+"r": "GENUS",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Americas, planted worldwide; sharp leaf tips and sap that irritates skin.",
+"up": [
+7683,
+1169
+]
+},
+{
+"n": "Vipers and pit vipers (all species)",
+"s": "Viperidae",
+"k": 5024,
+"r": "FAMILY",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Every viper and pit viper worldwide: rattlesnakes, adders, lanceheads, saw-scaled vipers, Russell's viper. Hemotoxic venom; all bites are emergencies.",
+"up": []
+},
+{
+"n": "Cobras, mambas, kraits, coral and sea snakes (all elapids)",
+"s": "Elapidae",
+"k": 9455,
+"r": "FAMILY",
+"g": "Reptile",
+"fa": "elapid",
+"lvl": 3,
+"note": "Every elapid worldwide: neurotoxic venom that can stop breathing. Treat every bite as life-threatening.",
+"up": []
+},
+{
+"n": "Burrowing asps (stiletto snakes)",
+"s": "Atractaspididae",
+"k": 5127,
+"r": "FAMILY",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 2,
+"note": "Africa and the Middle East; can bite sideways when held. Never pick one up.",
+"up": []
+},
+{
+"n": "Boomslang",
+"s": "Dispholidus typus",
+"k": 2452959,
+"r": "SPECIES",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Sub-Saharan Africa; rear-fanged tree snake whose venom causes delayed, severe bleeding.",
+"up": [
+2452958,
+6172
+]
+},
+{
+"n": "Twig snakes",
+"s": "Thelotornis",
+"k": 2456339,
+"r": "GENUS",
+"g": "Reptile",
+"fa": "snake",
+"lvl": 3,
+"note": "Africa; rear-fanged, deadly bleeding venom, no common antivenom.",
+"up": [
+6172
+]
+},
+{
+"n": "Crocodiles (all species)",
+"s": "Crocodylidae",
+"k": 5685,
+"r": "FAMILY",
+"g": "Reptile",
+"fa": "gator",
+"lvl": 3,
+"note": "All crocodiles: rivers, estuaries and coasts in the tropics.",
+"up": []
+},
+{
+"n": "Alligators and caimans",
+"s": "Alligatoridae",
+"k": 3238603,
+"r": "FAMILY",
+"g": "Reptile",
+"fa": "gator",
+"lvl": 3,
+"note": "Americas and China; fresh water, canals and ponds.",
+"up": []
+},
+{
+"n": "Dangerous scorpions (all Buthidae)",
+"s": "Buthidae",
+"k": 5848,
+"r": "FAMILY",
+"g": "Scorpion",
+"fa": "scorpion",
+"lvl": 3,
+"note": "The scorpion family behind nearly all serious stings worldwide (bark, fat-tailed, deathstalker, yellow scorpions).",
+"up": [
+872
+]
+},
+{
+"n": "Funnel-web spiders (all Atracidae)",
+"s": "Atracidae",
+"k": 6924098,
+"r": "FAMILY",
+"g": "Spider",
+"fa": "funnel",
+"lvl": 3,
+"note": "Eastern Australia; every species can be dangerous.",
+"up": [
+1496
+]
+},
+{
+"n": "Recluse and six-eyed sand spiders (all Sicariidae)",
+"s": "Sicariidae",
+"k": 9575,
+"r": "FAMILY",
+"g": "Spider",
+"fa": "recluse",
+"lvl": 2,
+"note": "Worldwide; bites can cause spreading skin wounds.",
+"up": [
+1496
+]
+},
+{
+"n": "Giant centipedes (all Scolopendridae)",
+"s": "Scolopendridae",
+"k": 4084,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "centipede",
+"lvl": 1,
+"note": "Warm regions worldwide; very painful bites.",
+"up": [
+1252
+]
+},
+{
+"n": "Wasps, hornets and yellowjackets (all Vespidae)",
+"s": "Vespidae",
+"k": 4490,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "sting",
+"lvl": 2,
+"note": "Ground, wall and tree nests; repeated stings; allergy can kill.",
+"up": [
+1457
+]
+},
+{
+"n": "Bees (all Apidae)",
+"s": "Apidae",
+"k": 4334,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "sting",
+"lvl": 2,
+"note": "Honey bees, bumblebees and relatives; swarms and allergy are the danger.",
+"up": [
+1457
+]
+},
+{
+"n": "Hard ticks (all Ixodidae)",
+"s": "Ixodidae",
+"k": 9167,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "tick",
+"lvl": 2,
+"note": "Lyme disease, spotted fevers, ehrlichiosis, tick-borne encephalitis. Check daily.",
+"up": [
+1425
+]
+},
+{
+"n": "Soft ticks (all Argasidae)",
+"s": "Argasidae",
+"k": 9168,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "tick",
+"lvl": 1,
+"note": "Caves, cabins and animal shelters; tick-borne relapsing fever.",
+"up": [
+1425
+]
+},
+{
+"n": "Mosquitoes (all Culicidae)",
+"s": "Culicidae",
+"k": 3346,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "vector",
+"lvl": 1,
+"note": "Malaria, dengue, West Nile, Zika and other diseases depending on region.",
+"up": [
+811
+]
+},
+{
+"n": "Puss and flannel moth caterpillars (Megalopygidae)",
+"s": "Megalopygidae",
+"k": 9409,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "caterpillar",
+"lvl": 2,
+"note": "Furry-looking caterpillars with hidden venomous spines.",
+"up": [
+797
+]
+},
+{
+"n": "Slug and saddleback caterpillars (Limacodidae)",
+"s": "Limacodidae",
+"k": 5474,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "caterpillar",
+"lvl": 1,
+"note": "Stinging spines on trees and shrubs.",
+"up": [
+797
+]
+},
+{
+"n": "Kissing bugs (all Triatominae relatives, Reduviidae)",
+"s": "Reduviidae",
+"k": 4324,
+"r": "FAMILY",
+"g": "Insect",
+"fa": "kissing",
+"lvl": 1,
+"note": "Assassin bugs; some carry Chagas disease in the Americas.",
+"up": [
+809
+]
+},
+{
+"n": "Box jellyfish (Chirodropidae)",
+"s": "Chirodropidae",
+"k": 3952,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "boxjelly",
+"lvl": 3,
+"note": "Tropical Indo-Pacific; the most dangerous jellyfish.",
+"up": [
+1015
+]
+},
+{
+"n": "Box jellyfish and Irukandji relatives (Carybdeidae)",
+"s": "Carybdeidae",
+"k": 8170,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "boxjelly",
+"lvl": 2,
+"note": "Warm seas worldwide.",
+"up": [
+9288429
+]
+},
+{
+"n": "Sea nettles and other stinging jellyfish (Pelagiidae)",
+"s": "Pelagiidae",
+"k": 9247,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "jelly",
+"lvl": 1,
+"note": "Coasts worldwide; painful stings.",
+"up": [
+711
+]
+},
+{
+"n": "Stonefish (all Synanceiidae)",
+"s": "Synanceiidae",
+"k": 4510,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "spine",
+"lvl": 3,
+"note": "Indo-Pacific reefs; the most venomous fish.",
+"up": [
+590
+]
+},
+{
+"n": "Scorpionfish and lionfish (Scorpaenidae)",
+"s": "Scorpaenidae",
+"k": 4508,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "spine",
+"lvl": 2,
+"note": "Venomous spines; reefs and rocky bottoms worldwide.",
+"up": [
+590
+]
+},
+{
+"n": "River stingrays (Potamotrygonidae)",
+"s": "Potamotrygonidae",
+"k": 2191,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "spine",
+"lvl": 2,
+"note": "South American rivers; painful, slow-healing wounds.",
+"up": [
+8214029
+]
+},
+{
+"n": "Cone snails (all Conidae)",
+"s": "Conidae",
+"k": 6779,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "paralytic",
+"lvl": 2,
+"note": "Tropical reefs; some can kill. Never pick up a cone shell.",
+"up": [
+982
+]
+},
+{
+"n": "Requiem sharks (bull, tiger, oceanic whitetip)",
+"s": "Carcharhinidae",
+"k": 2211,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "attack",
+"lvl": 2,
+"note": "Warm coasts and rivers worldwide.",
+"up": [
+887
+]
+},
+{
+"n": "Mackerel sharks (great white, mako)",
+"s": "Lamnidae",
+"k": 5888,
+"r": "FAMILY",
+"g": "Marine",
+"fa": "attack",
+"lvl": 3,
+"note": "Coastal waters worldwide.",
+"up": [
+885
+]
+},
+{
+"n": "Bears (all species)",
+"s": "Ursidae",
+"k": 9681,
+"r": "FAMILY",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Carry bear spray in bear country; never approach cubs or food.",
+"up": [
+732
+]
+},
+{
+"n": "Elephants (all species)",
+"s": "Elephantidae",
+"k": 9427,
+"r": "FAMILY",
+"g": "Mammal",
+"fa": "attack",
+"lvl": 3,
+"note": "Africa and Asia; give a wide berth, especially to mothers with calves.",
+"up": [
+799
+]
+},
+{
+"n": "Skunks (rabies)",
+"s": "Mephitidae",
+"k": 9679,
+"r": "FAMILY",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 1,
+"note": "Rabies carriers in the Americas.",
+"up": [
+732
+]
+},
+{
+"n": "Raccoons and relatives (rabies)",
+"s": "Procyonidae",
+"k": 5311,
+"r": "FAMILY",
+"g": "Mammal",
+"fa": "rabies",
+"lvl": 1,
+"note": "Rabies carriers; don't corner or feed.",
+"up": [
+732
+]
+},
+{
+"n": "Cassowaries (all)",
+"s": "Casuariidae",
+"k": 9286,
+"r": "FAMILY",
+"g": "Bird",
+"fa": "attack",
+"lvl": 2,
+"note": "Australia and New Guinea; dagger-clawed kicks.",
+"up": [
+8602104
+]
+},
+{
+"n": "Poison dart frogs (all Dendrobatidae)",
+"s": "Dendrobatidae",
+"k": 6732,
+"r": "FAMILY",
+"g": "Amphibian",
+"fa": "toxskin",
+"lvl": 2,
+"note": "Central and South America; skin toxins. Never handle.",
+"up": [
+952
+]
+},
+{
+"n": "Poison ivy, oak, sumac and lacquer trees (all Toxicodendron)",
+"s": "Toxicodendron",
+"k": 8686559,
+"r": "GENUS",
+"g": "Plant",
+"fa": "contact",
+"lvl": 2,
+"note": "Urushiol oil: the most common workplace plant rash. Never burn it.",
+"up": [
+2398,
+933
+]
+},
+{
+"n": "Spurges and pencil cactus (Euphorbia)",
+"s": "Euphorbia",
+"k": 11397237,
+"r": "GENUS",
+"g": "Plant",
+"fa": "contact",
+"lvl": 2,
+"note": "Milky sap burns skin and eyes; eye protection when cutting.",
+"up": [
+4691,
+1414
+]
+},
+{
+"n": "Hogweeds and cow parsnips (all Heracleum)",
+"s": "Heracleum",
+"k": 3034824,
+"r": "GENUS",
+"g": "Plant",
+"fa": "photo",
+"lvl": 2,
+"note": "Sap plus sunlight causes severe burns.",
+"up": [
+6720,
+1351
+]
+},
+{
+"n": "Gas plant (burning bush)",
+"s": "Dictamnus",
+"k": 3190395,
+"r": "GENUS",
+"g": "Plant",
+"fa": "photo",
+"lvl": 1,
+"note": "Europe and Asia; sap plus sunlight blisters skin.",
+"up": [
+2396,
+933
+]
+},
+{
+"n": "Nettles (all Urtica)",
+"s": "Urtica",
+"k": 2984391,
+"r": "GENUS",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 1,
+"note": "Stinging hairs; damp ground worldwide.",
+"up": [
+6639,
+691
+]
+},
+{
+"n": "Wood nettles",
+"s": "Laportea",
+"k": 2984461,
+"r": "GENUS",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 1,
+"note": "North American and Asian woods; stinging hairs.",
+"up": [
+6639,
+691
+]
+},
+{
+"n": "Stinging trees (all Dendrocnide)",
+"s": "Dendrocnide",
+"k": 6414479,
+"r": "GENUS",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 3,
+"note": "Australia and Southeast Asia; pain for weeks.",
+"up": [
+6639,
+691
+]
+},
+{
+"n": "Bull nettle / spurge nettle",
+"s": "Cnidoscolus",
+"k": 3073435,
+"r": "GENUS",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 1,
+"note": "Southern U.S. and Latin America; stinging hairs.",
+"up": [
+4691,
+1414
+]
+},
+{
+"n": "Noseburns (Tragia)",
+"s": "Tragia",
+"k": 3061520,
+"r": "GENUS",
+"g": "Plant",
+"fa": "nettle",
+"lvl": 1,
+"note": "Americas and Africa; stinging hairs.",
+"up": [
+4691,
+1414
+]
+},
+{
+"n": "Ragweeds (all Ambrosia)",
+"s": "Ambrosia",
+"k": 3110576,
+"r": "GENUS",
+"g": "Plant",
+"fa": "pollen",
+"lvl": 1,
+"note": "Heavy pollen: hay fever and asthma.",
+"up": [
+3065,
+414
+]
+},
+{
+"n": "Parthenium weed (congress grass)",
+"s": "Parthenium",
+"k": 3086782,
+"r": "GENUS",
+"g": "Plant",
+"fa": "contact",
+"lvl": 2,
+"note": "Invasive in India, Australia, Africa; skin rash and asthma.",
+"up": [
+3065,
+414
+]
+},
+{
+"n": "Mesquite thorns",
+"s": "Prosopis",
+"k": 2970763,
+"r": "GENUS",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Americas, invasive in Africa and Australia; long thorns puncture tires and skin.",
+"up": [
+5386,
+1370
+]
+},
+{
+"n": "Black locust (thorns, poisonous bark and seeds)",
+"s": "Robinia",
+"k": 2952066,
+"r": "GENUS",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "North America, planted worldwide.",
+"up": [
+5386,
+1370
+]
+},
+{
+"n": "Sandbox tree (spiny trunk, toxic sap)",
+"s": "Hura crepitans",
+"k": 5380015,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "spines",
+"lvl": 2,
+"note": "Tropical Americas and Africa; sap blinds, seeds explode.",
+"up": [
+3071143,
+4691,
+1414
+]
+},
+{
+"n": "Yuccas (sharp leaf tips)",
+"s": "Yucca",
+"k": 2775496,
+"r": "GENUS",
+"g": "Plant",
+"fa": "spines",
+"lvl": 1,
+"note": "Americas, planted worldwide.",
+"up": [
+7683,
+1169
+]
+},
+{
+"n": "Death camas",
+"s": "Toxicoscordion",
+"k": 2741758,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Western North America; bulbs mistaken for wild onions.",
+"up": [
+7700,
+1172
+]
+},
+{
+"n": "Water dropworts (Oenanthe)",
+"s": "Oenanthe",
+"k": 3034893,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "European and Asian wetlands; deadly roots.",
+"up": [
+6720,
+1351
+]
+},
+{
+"n": "Poison hemlocks (Conium)",
+"s": "Conium",
+"k": 3034806,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Roadsides and ditches worldwide; deadly if eaten.",
+"up": [
+6720,
+1351
+]
+},
+{
+"n": "Thornapples (all Datura)",
+"s": "Datura",
+"k": 2928734,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Weedy ground worldwide; every part poisonous.",
+"up": [
+7717,
+1176
+]
+},
+{
+"n": "Tobacco plants (Nicotiana)",
+"s": "Nicotiana",
+"k": 2928756,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Nicotine poisoning; green tobacco sickness for field workers.",
+"up": [
+7717,
+1176
+]
+},
+{
+"n": "Foxgloves (all Digitalis)",
+"s": "Digitalis",
+"k": 3172032,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Heart poison.",
+"up": [
+2420,
+408
+]
+},
+{
+"n": "Hellebores (Helleborus)",
+"s": "Helleborus niger",
+"k": 3033107,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Europe and Asia, gardens worldwide; heart poison.",
+"up": [
+2741682,
+2410,
+399
+]
+},
+{
+"n": "Daphnes",
+"s": "Daphne",
+"k": 3188453,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 2,
+"note": "Berries and sap are poisonous and blister skin.",
+"up": [
+2428,
+941
+]
+},
+{
+"n": "Wisterias",
+"s": "Wisteria",
+"k": 2977309,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Seeds and pods poisonous.",
+"up": [
+5386,
+1370
+]
+},
+{
+"n": "Lupines",
+"s": "Lupinus",
+"k": 2963774,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Seeds poisonous (livestock and people).",
+"up": [
+5386,
+1370
+]
+},
+{
+"n": "Bracken fern",
+"s": "Pteridium aquilinum",
+"k": 5275012,
+"r": "SPECIES",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Worldwide; poisonous to livestock, carcinogenic.",
+"up": [
+5275011,
+6623,
+392
+]
+},
+{
+"n": "Groundsels and ragworts (Senecio)",
+"s": "Senecio",
+"k": 3106738,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Liver poisons; gloves when pulling.",
+"up": [
+3065,
+414
+]
+},
+{
+"n": "Philodendrons",
+"s": "Philodendron",
+"k": 2861312,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 1,
+"note": "Tropical and indoor plants; sap crystals burn the mouth.",
+"up": [
+6979,
+551
+]
+},
+{
+"n": "Oleanders (Nerium)",
+"s": "Nerium",
+"k": 3169755,
+"r": "GENUS",
+"g": "Plant",
+"fa": "ingest",
+"lvl": 3,
+"note": "Heart poison in every part; never burn it.",
+"up": [
+6701,
+412
+]
+}
+]
+}

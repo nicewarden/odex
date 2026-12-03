@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="odex-build" content="137">
+<title>ODEX: free OSHA rules, answers and safety forms</title>
+<meta name="description" content="Free OSHA guide: 29 CFR, verified answers, safety forms, trade certifications and career ladders, SDS, pictograms and field charts. No sign-in needed. Download for Windows and Android.">
+<link rel="icon" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="style.css?v=1035c">
+<link rel="stylesheet" href="leaflet/leaflet.css">
+</head>
+<body>
+<div id="boot"><div class="boot-card"><img src="logo.png" alt=""><div class="spin"></div><p class="muted">Loading the library (the first visit takes a moment)…</p></div></div>
+<div id="login" class="login hidden">
+  <div class="login-card">
+    <img src="logo.png" alt="">
+    <div class="f16">Enter the PIN shown in the app (More → Settings → O-DEX on the Web).</div>
+    <form id="login-form" class="tfrow"><label class="tf"><input id="pin" inputmode="numeric" autocomplete="off" maxlength="6" placeholder=" "><span class="lab">6-digit PIN</span></label>
+      <button class="btn charged" type="submit">Sign in</button></form>
+    <div id="login-msg" class="warn f13"></div>
+  </div>
+</div>
+<div id="app" class="shell hidden">
+  <nav id="rail"></nav>
+  <div class="col">
+    <div id="updbar" class="hidden"></div>
+    <header id="topbar"></header>
+    <div id="scroll"><main id="main"></main></div>
+    <nav id="navbar"></nav>
+  </div>
+</div>
+<script src="leaflet/leaflet.js"></script>
+<script src="odex-core.js?v=1035c"></script>
+<script src="odex-site.js?v=1035c"></script>
+<script src="app.js?v=1035c"></script>
+<script src="forms.js?v=1035c"></script>
+<script src="jhafill.js?v=1035c"></script>
+<script src="noble.js?v=1035c"></script>
+<script src="weather.js?v=1035c"></script>
+<script src="trades.js?v=1035c"></script>
+<script src="electrical.js?v=1035c"></script>
+<script src="tools.js?v=1035c"></script>
+<script src="natural.js?v=1035c"></script>
+<script src="photos.js?v=1035c"></script>
+<script src="lawhere.js?v=1035c"></script>
+<script src="liveupdates.js?v=1035c"></script>
+<script src="legal.js?v=1035c"></script>
+<script src="mycerts.js?v=1035c"></script>
+<script src="lang.js?v=1035c"></script>
+<script src="comments.js?v=1035c"></script>
+<script>start();</script>
+</body>
+</html>
